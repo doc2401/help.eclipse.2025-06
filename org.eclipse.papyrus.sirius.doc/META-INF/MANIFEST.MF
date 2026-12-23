@@ -1,0 +1,242 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.1
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-Vendor: %providerName
+Bundle-ActivationPolicy: lazy
+Bundle-Version: 7.0.0.202506041214
+Bundle-Localization: plugin
+Bundle-SymbolicName: org.eclipse.papyrus.sirius.doc;singleton:=true
+Automatic-Module-Name: org.eclipse.papyrus.sirius.doc
+Eclipse-SourceReferences: scm:git:git://git.eclipse.org/gitroot/papyrus/
+ org.eclipse.papyrus.git;path="plugins/doc/org.eclipse.papyrus.sirius.do
+ c";commitId=323479553a6592b58590e73cca0beffb8258d728
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-userDoc-main-toc
+ .xml
+SHA-256-Digest: hhWA31tSX1XKzKCJEtiVckK8+3tUADBWk462ZjK/o/s=
+
+Name: plugin.xml
+SHA-256-Digest: ib8NrrlUxpfPoVqQs5abzuPl19lW8ubqclZloq1n9pE=
+
+Name: image/user/rotative_images2.png
+SHA-256-Digest: TKOH38L8VkGTyv+j5i88nuJxhwdw/b3KZfXPW0vMmw8=
+
+Name: image/dev/sirius_sequence_combined.png
+SHA-256-Digest: CcIQAXb2LyhWL1DfYthwnSMcpW2VK0BD39rzFhWQTac=
+
+Name: image/dev/sirius_sequence_eannotation_combined.png
+SHA-256-Digest: odtDMzNFBC+HAdBzZLRuxzVpWm96AGwjK6yvda8Y2gA=
+
+Name: image/user/SD_TimeObservationTool.png
+SHA-256-Digest: 4AskJWmVas8sHJmUKrSzksvgfN1dhzieBUfomEFvXdM=
+
+Name: image/user/2_NotationView.png
+SHA-256-Digest: GU5CL2fD/uR8iYo18c+3nobORtAw7xzSmMMUQoiXsT4=
+
+Name: image/dev/2_LoadViewpoint.png
+SHA-256-Digest: +Ttlx45Cxl35uB5UiCxBzoITTMcqD5+Ihy+EfJwmM68=
+
+Name: image/dev/3_ModelExplorer.png
+SHA-256-Digest: sb+qsIiDWxuSYX854Edj3AWFpUHIgRB7H5s+JZC+MxM=
+
+Name: image/dev/sirius_sequence_combined_fragment_parallel_execution.png
+SHA-256-Digest: s2lwDgXNtMzNmPemvpMWmwUaXd47yVbKhBI5EHXhkWc=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-main-toc.xml
+SHA-256-Digest: 77kgXHegjsBAku43WcSxl8ohzhCJ02JSHCDNVzUns9w=
+
+Name: image/user/CSD_LoopOnTypedPort.png
+SHA-256-Digest: YvHCTaMuX3nKTOeZ5EqKELGEzksxlrt8hF0WXEeVzi0=
+
+Name: image/dev/sirius_sequence_debug_ordering.png
+SHA-256-Digest: 60N5ukxUCIOCoHw1py2iMHugROZvcunqwrLinoi8+s4=
+
+Name: image/user/9_NewSiriusDiagram.png
+SHA-256-Digest: YVA1DFWxO3cmDP1yebWnk6JCmvq7n5r6/Nb9GHzBHYw=
+
+Name: image/dev/5_DefineRepresentation.png
+SHA-256-Digest: Cnsd6tz0EATdhf6Q1C5dMcM6N5i87eRjc6WitQZd/HY=
+
+Name: plugin.properties
+SHA-256-Digest: vHwzbcLPM3pH6rDQpqY/zSdGzLQ1lpMin/3bA3gjfWY=
+
+Name: image/user/rotative_images1.png
+SHA-256-Digest: 1WvQnkUTTgIm17Lt0FpHLEbrlWn81XREkb7kIlhaVfc=
+
+Name: image/user/10_Xtext.png
+SHA-256-Digest: Z4slpng1i5LzBQnz5T+oX7FnRbGZMbTu8cSrf9Ev8h4=
+
+Name: image/user/5_ShowHide.png
+SHA-256-Digest: o0seblwJHN7/GMif+Q+sF502sZtC7zus6vTVX+P/u2Q=
+
+Name: image/dev/3DContainer.png
+SHA-256-Digest: DTA9K0LtwXFA5XqHNp93QebRIGHjDCowsW4xAcUVPrI=
+
+Name: image/user/SD_MsgSyncObservation.png
+SHA-256-Digest: oF9KptKTJsK5/XoZeQr3MQh5eRTLfOxftt97iLUmDEc=
+
+Name: image/user/rotative_images4.png
+SHA-256-Digest: ciWfvkMS+xY8UvehbBb47P68TqVdDrKKQyxcVdExQfE=
+
+Name: image/dev/6_SiriusTabbar.png
+SHA-256-Digest: SJIU/OgtHY2ntdDbaVw6u69aYTJvQFba4fn38YNNGUY=
+
+Name: image/dev/sirius_sequence_eannotation_sync.png
+SHA-256-Digest: mMJmZZcdWvzi0IwobPPfh1KBYbCiHVsEZBal+cqJBXw=
+
+Name: image/user/ClassDiagram_Property_CreateDefaultValue.png
+SHA-256-Digest: ohnckjBPOqZ8Hs4TfjtoY53+CCayQMjI0acpvlPtlt8=
+
+Name: image/user/DeleteButtons.png
+SHA-256-Digest: yz1VOWUBtBC72GhCi5HpFmvkQi4Cts8vL4bnzmCEa+o=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-userDoc.html
+SHA-256-Digest: sbxwbVA/LUu6UK28VyI3tqpWQVnDcp6Jfq7oj16vUs0=
+
+Name: image/dev/sirius_sequence_ordering.png
+SHA-256-Digest: V70SZtL86nBrRRe0LCMKnTH7+Fz6WlX/2hdLat+MwgE=
+
+Name: image/user/rotative_images3.png
+SHA-256-Digest: i6w49zw7bpqp7OZbI1iBSlF05CsX70p8v1rgvHjwhew=
+
+Name: image/dev/sirius_sequence_combined_fragment_parallel_execution_ean
+ notations.png
+SHA-256-Digest: VdJjgPZFpdiUbafCZPt040as/vpUPfuR3zXgttFlAao=
+
+Name: image/user/3_ModelExplorer.png
+SHA-256-Digest: sb+qsIiDWxuSYX854Edj3AWFpUHIgRB7H5s+JZC+MxM=
+
+Name: image/dev/sirius_sequence_eannotation_async.png
+SHA-256-Digest: w6sc2tG2TOUOiuF7vwo9VON1xuewgl2SxyqSN137hoY=
+
+Name: image/dev/rotativeImage_CustomStyle.png
+SHA-256-Digest: TT2OOql9RtcWUFrrg3XFCGRakzsr9sWAg27M0uMArQU=
+
+Name: image/user/SiriusDiagram_UnsynchronizedMenu.png
+SHA-256-Digest: bWfpxNdtyraVU/OID2MY4yeScdVQIctFQah+esy7LeI=
+
+Name: image/user/decisionNode.png
+SHA-256-Digest: sbSHdIUpYCgqnaj+2FiuKesK81r6ZlKyzTVLM24ppG0=
+
+Name: image/user/4_Layer.png
+SHA-256-Digest: AEy+qwYNieyX45EPzz8Fje5sB5zo8s/DIGKkwrTJCFU=
+
+Name: image/user/PRDdiagram.png
+SHA-256-Digest: 0ea02/ND0UJ3/ld3Y/482btYXvTF/MRpG0ULZwR0llE=
+
+Name: image/user/ClassDiagram_Property_DeleteDefaultValue.png
+SHA-256-Digest: +ovIbtEnVkV52uZM1jHx3QvbQqeEqKStqNlPIDpbHI4=
+
+Name: image/user/sequenceDiagram.png
+SHA-256-Digest: hvpolwd6F1Gq/uaXrlKRntdsJqfUZp+KxowTI93GTYI=
+
+Name: image/user/LabelDisplay.png
+SHA-256-Digest: eni4LYYdBcqZutGI5STKEOlua+ZaCOL0tg17HmxFz5s=
+
+Name: image/dev/sirius_sequence_sync.png
+SHA-256-Digest: YMNR2U1DJY3ZgUTkIPhn+Fqy5QzkQp0yOZNzsoeh6ZM=
+
+Name: image/dev/sirius_sequence_eannotations.png
+SHA-256-Digest: WWY28yw7CG7vSkPDV2ujXzPbyMZrGVdvU4UKXhkgNh4=
+
+Name: image/user/8_Connect.png
+SHA-256-Digest: aIbuW/doioXLr0+AUEmRhfZ9+LCFmY3zidc5MvvKgfw=
+
+Name: image/user/CODdiagram.png
+SHA-256-Digest: qN5ZYYtlgT8/1X9IxnD79pVh+qZXfq70notOGfj0N04=
+
+Name: image/user/DragAndDropEdge.png
+SHA-256-Digest: 5Csx+/VGrFP5/gTWVZSEY63B3RpuvnsPwn9ysIFbmEo=
+
+Name: image/dev/2_SelectOdesign.png
+SHA-256-Digest: jThrQA6ZjE/kEPXdK8Q7lcLpsxJWd0C+w0FCHokng8Q=
+
+Name: image/dev/4_AddRespresentation.png
+SHA-256-Digest: S1v2/JT2J2ourNQnVv6+n7A0gauUtkVEr3o+KXicFGs=
+
+Name: image/user/DDdiagram.png
+SHA-256-Digest: 1xReN8WfWMvsV6TZOARCP+41+jbwm02SJ6VETSXyLus=
+
+Name: image/user/ADdiagram.png
+SHA-256-Digest: 8uoiOzVkpYwWLuB/hZpcCktMK5fuapXfHt6jYGXQoqQ=
+
+Name: META-INF/maven/org.eclipse.papyrus/org.eclipse.papyrus.sirius.doc/
+ pom.xml
+SHA-256-Digest: /teVOuItkHpp0jvllrq6/JSArX018S8jt8Q0JHlrYwQ=
+
+Name: image/dev/sirius_sequence_creation_tool.png
+SHA-256-Digest: 1TuYKRxbTRB9UDJ0C9u0ryBTGFvq8f4Jcpdxun95TpY=
+
+Name: image/user/CSD_FixLoopOnTypedPort.png
+SHA-256-Digest: HznMTJZTSAHIt8eY0DF+5uy02ed0mNOLFWQLpWjmQ/8=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-devDoc.html
+SHA-256-Digest: TcwzH89hBlGiJtMqDyV7yJbqA98v+PZDX5pinSxb+jo=
+
+Name: image/user/CPDdiagram.png
+SHA-256-Digest: g7BZLmE8eSfn+J4hb68IB0maDdmj8Zc8n2BDkOj9ohE=
+
+Name: image/dev/Sirius_Diagram_Synchonization_Preference.png
+SHA-256-Digest: kE33qBQHPfvX9haDcl0k51y6y9n7aTuG0D3EGsYciq4=
+
+Name: image/user/UCDdiagram.png
+SHA-256-Digest: zj+Ihp8I6O1dZCLdXiXPmIguHRG7xeVQIBIhBt8LBw8=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-devDoc-toc.xml
+SHA-256-Digest: MFO7IqHksXx1gf6kReDQno+mDwv61OlAnYPxsfSbcQc=
+
+Name: image/user/popupBar.png
+SHA-256-Digest: OMSlANIHK35zizeI1Ahy81vVJLeohQzRBVxJXZ7ZHjM=
+
+Name: about.html
+SHA-256-Digest: x2Vc5Iw1AJrMm/jtP2NUpiFUZc5Av9sabhT5ELbt8UE=
+
+Name: image/user/BorderNode_DnD.png
+SHA-256-Digest: UkH7CUooXDT1jm6nyK8EmeuHI2fJJ3qcSB344YZ1Jbk=
+
+Name: image/dev/3_RegisterRepresentation.png
+SHA-256-Digest: 2FigmUMn8sD0whYspSBpbX9cxjlns9NSE8eT4RYrugk=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-userDoc-toc.xml
+SHA-256-Digest: 00aZEPMBgeo+y+IP4F8JVADgHHpLMLDJcomKp800Cqk=
+
+Name: image/user/PADdiagram.png
+SHA-256-Digest: 783e1FO6YWU5KXxI9RPRher3nUrEx3RYuNHKYU7IjOs=
+
+Name: image/user/activityNodeSemanticContainer.png
+SHA-256-Digest: xCC2fazdwb9oQZ/X+YdkTUOUIMAQA3y2ZjuEKINct60=
+
+Name: image/user/CSDdiagram.png
+SHA-256-Digest: ChSB25YUm1iTdHspCPtZdCQMpAnHM9e8BAXekCFN44s=
+
+Name: image/user/unsynchronized_status.png
+SHA-256-Digest: TlTgc6Q19xCXzgFFWo/sP07EN7GcZtA2DJtrLXlqbF0=
+
+Name: image/dev/1_ViewCreation.png
+SHA-256-Digest: opIjJMxbkUEnK1AG8Nstnh/YxizqQWGL1hiVTfHQfWw=
+
+Name: image/user/synchronized_status.png
+SHA-256-Digest: s6edvRgwf2svKqCI+atH2QbZGZTd8jLANjA7c00awYU=
+
+Name: image/user/SD_DurationCreation.png
+SHA-256-Digest: LDoTq8kG9c9/KQjgqx6a4LKF2pD2HxlVRLNfzYZzHx8=
+
+Name: image/dev/sirius_sequence_debug_eannotation.png
+SHA-256-Digest: PDM/IjSCf+8uEvMo3RKpODY/Vwi49tv8xE2Ef/j4sv0=
+
+Name: META-INF/maven/org.eclipse.papyrus/org.eclipse.papyrus.sirius.doc/
+ pom.properties
+SHA-256-Digest: MiKG0iV1gckWgXGxfyPLhKhvoU929evDzOsF7Xe4AWM=
+
+Name: image/user/activityNodeGraphicalContainer.png
+SHA-256-Digest: 8YBzhuS/O+yE8zN+QP7CiGOkb2p8bcVOrqLPd3LnXwo=
+
+Name: image/user/5_Palette.png
+SHA-256-Digest: nvLURvyoRUOxmvbwnno7KDThTVMzGqIRY/6puwrasX8=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-devDoc-main-toc.
+ xml
+SHA-256-Digest: dk6vT7q6yqPSv0944bqSB5U23lkyacGA6rWwpzdjq0Q=
+

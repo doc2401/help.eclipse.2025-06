@@ -1,0 +1,142 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %bundleName
+Bundle-SymbolicName: org.eclipse.cdt.meson.docs;singleton:=true
+Bundle-Version: 12.1.0.202505191828
+Bundle-Vendor: %provider
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help;bundle-version="[3.10.500,4)",org.eclip
+ se.ui.cheatsheets;bundle-version="[3.8.600,4)"
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-cdt/cdt;pat
+ h="build/org.eclipse.cdt.meson.docs";commitId=74e7b5042749b4cd7a1540439
+ 1b66b359d7ebfb1
+
+Name: index/segments_1
+SHA-256-Digest: F+FTx03dMJxyDCC2M/cqVbV7uU0jJFa3Q5AcjYDXM/E=
+
+Name: plugin.xml
+SHA-256-Digest: LterMxO7YSj1UlM4hCvVOCNeeTGllTsBx8kI79hzMnY=
+
+Name: index/_1_Lucene99_0.tmd
+SHA-256-Digest: VR4TOFjFHLHcafWDmWZrwpdtb4MBCjfT4FjFKTNUpgc=
+
+Name: index/indexed_docs
+SHA-256-Digest: vqiptF9NVqKT6gwiYACF3ozUPP+9CsD1/5netxyUrdg=
+
+Name: CDT/Meson/User_Guide/Building.html
+SHA-256-Digest: 8dMdu8+gco3fPe2PS6766uNmsPjbqdxcwrf/6LmyqbU=
+
+Name: CDT/Meson/User_Guide/Creating-a-Meson-Project.html
+SHA-256-Digest: W9b5+x8/7EGxZFgpBdhKFShx6YmV4lqe4sw2F377P3s=
+
+Name: CDT/Meson/User_Guide/Configuration.html
+SHA-256-Digest: aMweyb8BUrhHQjFgjAIM8XauGwYCjke9iIEAYOqMks0=
+
+Name: index/_1.si
+SHA-256-Digest: r37RF20WFlvk5cwsrR9XSVPF/GhcfPHwEhZ+IbH1wpw=
+
+Name: CDT/Meson/User_Guide/images/MesonLaunchbarBuild.png
+SHA-256-Digest: E4LajU/QbFKdBsxvhD1d/XmRg4RSSktxeuyhGPQ61lY=
+
+Name: index/_1_Lucene99_0.pos
+SHA-256-Digest: tnTzuA9HcNKRg8SpikFKN4HQ9O5T0KWtYgwqoaMZpPY=
+
+Name: CDT/Meson/User_Guide/images/MesonNewProjectDialog.png
+SHA-256-Digest: +lUNB4y9tO16DXYAzu4llXcp4ikZVxKvVLsbLMt6Cmw=
+
+Name: CDT/Meson/User_Guide/User-Guide.html
+SHA-256-Digest: DwgLdZyV/Fv7SjHV1tUO/D7m5HdkcQGlkSsQE3j7yCw=
+
+Name: images/prev.gif
+SHA-256-Digest: I4Bs/TypPpF2FValAaI3lNDWuD4KFikkGjdaeiyR4Yc=
+
+Name: index/_1.nvm
+SHA-256-Digest: /gBij4mJVfPMBM2RyPAzYIIRtnH9XBA9nHmWC0CuKkA=
+
+Name: index/_1.fnm
+SHA-256-Digest: XMBvuK+5ASFZUGa0/Sijt4Pm4zGDCgNrp/KaRWdlNaU=
+
+Name: index/_1_Lucene99_0.tim
+SHA-256-Digest: rMZvl9ABn8RCghwabm7CuqTakP2B1+9ez2c0Gh3OT9w=
+
+Name: CDT/Meson/User_Guide/images/MesonRunNinja.png
+SHA-256-Digest: p7vihju/0Ftf1KgfBJKwja2YpY52HPA3OMSrRKChsJc=
+
+Name: index/_1_Lucene99_0.tip
+SHA-256-Digest: whrzUvyyGp7XcFnJJPbADZRiwwUKkb5iUxjIaqkYfZg=
+
+Name: index/_1.fdx
+SHA-256-Digest: MC5Ke6gInTXdNR671eRCFXvd7oZiTIwaSOxqJlS7iQg=
+
+Name: book.css
+SHA-256-Digest: UCuR8Qyhx1o7HqT9o8lvZb2d5k/w0hlkeZGQT0LLn0Y=
+
+Name: index/_1.fdm
+SHA-256-Digest: 1c73NP1HDiM8XbzoU4ahADnUH75UJyIyEHLzXa/KMKg=
+
+Name: plugin.properties
+SHA-256-Digest: 5FrgzWt5p2Dp4yAXAYf0C2u9RD+Y1dhyhivxWg7VF/g=
+
+Name: CDT/Meson/User_Guide/Updating-This-Document.html
+SHA-256-Digest: Y4uRFwjGVyGQMtfHEsdxGtnRZuXouwiSMFciowRP7BU=
+
+Name: index/_1.fdt
+SHA-256-Digest: 6DF/qrswaLkCnad5zoQ5t0lHvVPKwNXyvNbGLBKjR7c=
+
+Name: about.html
+SHA-256-Digest: RvukeXiD1GnUclxaggNaNsE9vlj0EQRiCopdFNLCinM=
+
+Name: META-INF/maven/org.eclipse.cdt/org.eclipse.cdt.meson.docs/pom.xml
+SHA-256-Digest: cVrV8jMxy7BpCnSNbCzvgCnCrirDMCJpftAjTnWKZgk=
+
+Name: CDT/Meson/User_Guide/images/MesonExistingProject.png
+SHA-256-Digest: 6Yl1UMf9EhZvHdeoPj4eh8tYceQjtRf1jsPgPSmETE0=
+
+Name: images/home.gif
+SHA-256-Digest: 4cB3uzSzawBtPtcQboiWU16+RMytdhxFuZZGzwENCF8=
+
+Name: index/write.lock
+SHA-256-Digest: 47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+
+Name: CDT/Meson/User_Guide/images/MesonHammerIcon.png
+SHA-256-Digest: Z8Od86sD06Tiq6Tfa2fDe5So1AkqMH0uzDgSb8C/7i0=
+
+Name: META-INF/maven/org.eclipse.cdt/org.eclipse.cdt.meson.docs/pom.prop
+ erties
+SHA-256-Digest: miuOxAVrxpxZtOJmzrFmGgPFMesZwxJ1CjTT0kKFIoE=
+
+Name: images/next.gif
+SHA-256-Digest: IFqoxpwo9EXNAc2xh0M2KmlZWC1RBMxv8nWCwhMwRtI=
+
+Name: CDT/Meson/User_Guide/images/MesonConfigurePropertyPage.png
+SHA-256-Digest: GK6JgxwD3u1WsXiddoznhSVcAMJ0gd/3XUzBUwBZlNU=
+
+Name: index/_1_Lucene99_0.doc
+SHA-256-Digest: kvO0Cq7kcaCyRwKFB2UHWTLB40qbcUTk9ft4m4sU84Q=
+
+Name: index/indexed_dependencies
+SHA-256-Digest: hF0mvtb/e6agOJ/irCBO/16OPbTckauyElIytu6IyFI=
+
+Name: index/_1.nvd
+SHA-256-Digest: 8ZinTW+qdaE66FKDqbjdsP9VeBF/qPWuAXOk8Zo9F8Y=
+
+Name: CDT/Meson/User_Guide/images/MesonCleanBuild.png
+SHA-256-Digest: 7V77zJ/jWskSQ9KYh+cx76waA6ruK7PB4KilATDcKdM=
+
+Name: index/indexed_contributions
+SHA-256-Digest: ldied+1DvfHFq+ubvpLjDidA1OPdOh5UKCsT4ypLdGk=
+
+Name: toc.xml
+SHA-256-Digest: O0r2znDss/N65zyCdQvQ7It4xyLG42fmZJoFxKjlzF4=
+
+Name: CDT/Meson/User_Guide/images/MesonUnconfiguredPropertyPage.png
+SHA-256-Digest: j0J+4gJ2JLTBHQ/70X+CZPkAlF1tWxu6jaGCWbVh1xI=
+
+Name: doc/notices.html
+SHA-256-Digest: Nx6R4pboZTNUruLycJyfl5zm1MjRQjqTTyhpTQxK8Rw=
+
+Name: CDT/Meson/User_Guide/Supported-Environments.html
+SHA-256-Digest: SA71DmfG+9Lhodtg6lC5g8NMmpDJ6HxS/7KYVGUapS4=
+

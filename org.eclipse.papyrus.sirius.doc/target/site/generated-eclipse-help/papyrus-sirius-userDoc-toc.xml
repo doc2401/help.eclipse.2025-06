@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<toc topic="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html" label="papyrus-sirius-userDoc">
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html" label="Papyrus-SiriusDiag Integration Introduction"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#How_to_create_a_new_Sirius_Diagram_in_my_UML_model" label="How to create a new Sirius Diagram in my UML model"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#How_to_show.2Fhide_Sirius_Diagram_in_the_ModelExplorer" label="How to show/hide Sirius Diagram in the ModelExplorer"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#How_to_use_sirius_diagram" label="How to use sirius diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Sirius_diagram" label="Sirius diagram">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Layers" label="Layers"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Common" label="Common">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Palette_tools" label="Palette tools"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Drag_and_drop_from_explorer" label="Drag and drop from explorer"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Drag_and_drop_inside_diagram" label="Drag and drop inside diagram"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Deletion_.28from_diagram_or_model.29" label="Deletion (from diagram or model)"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Show_.2F_Hide" label="Show / Hide"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Diagram_Synchronization_with_the_ModelExplorer" label="Diagram Synchronization with the ModelExplorer"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Diagram_Synchronization_with_the_Property_View" label="Diagram Synchronization with the Property View"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#ModelExplorer_Synchronization_with_a_Papyrus_Sirius_Diagram" label="ModelExplorer Synchronization with a Papyrus Sirius Diagram"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Pin_.2F_Unpin" label="Pin / Unpin"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Xtext" label="Xtext"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Rotative_Images" label="Rotative Images"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Popup_Bar" label="Popup Bar"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Activity_Diagram" label="Activity Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features" label="Specific Features">
+				<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Pins" label="Pins"></topic>
+				<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Container" label="Graphical Container"></topic>
+				<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Decision_Node" label="Decision Node"></topic>
+			</topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Class_Diagram" label="Class Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Features" label="Features">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#UML::Property" label="UML::Property"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Communication_Diagram" label="Communication Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_2" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_2" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_2" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_2" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_2" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_2" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_2" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_2" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Component_Diagram" label="Component Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_3" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_3" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_3" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_3" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_3" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_3" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_3" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_3" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Composite_Structure_Diagram" label="Composite Structure Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_4" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_4" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_4" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_4" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_4" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_4" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_4" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_4" label="Reconnection"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_loop_on_typed_property" label="Representation loop on typed property"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Deployment_Diagram" label="Deployment Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_5" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_5" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_5" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_5" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_5" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_5" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_5" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_5" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Package_Diagram" label="Package Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_6" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_6" label="Label"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_6" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_6" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_6" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_6" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_6" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Profile_Diagram" label="Profile Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_7" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_7" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_6" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_7" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_7" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_7" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_7" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_7" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Sequence_Diagram" label="Sequence Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_8" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_8" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_7" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Node_creation" label="Node creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_8" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_8" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_8" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_8" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_8" label="Reconnection"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Use_Case_Diagram" label="Use Case Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Representation_9" label="Representation">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Label_9" label="Label"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Specific_Features_8" label="Specific Features"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Edge_creation_9" label="Edge creation"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Direct_Edit_9" label="Direct Edit"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Graphical_Drag_and_Drop_9" label="Graphical Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Semantic_Drag_and_Drop_9" label="Semantic Drag and Drop"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-userDoc.html#Reconnection_9" label="Reconnection"></topic>
+	</topic>
+	<anchor id="additions"/>
+</toc>

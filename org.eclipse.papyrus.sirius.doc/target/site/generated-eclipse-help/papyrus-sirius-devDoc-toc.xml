@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<toc topic="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html" label="papyrus-sirius-devDoc">
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html" label="Papyrus-Sirius Developer Guides">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Java_Code_Style" label="Java Code Style"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Plug-in_Preferences" label="Plug-in Preferences"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Eclipse.ini" label="Eclipse.ini"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Manifest.ini" label="Manifest.ini"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Architecture_of_Papyrus-Sirius" label="Architecture of Papyrus-Sirius">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Git_Architecture" label="Git Architecture"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#odesign_file_conception_rules" label="odesign file conception rules">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Mapping_for_elements_defined_outside_of_the_current_diagram_context" label="Mapping for elements defined outside of the current diagram context"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Sirius_viewpoint" label="Sirius viewpoint"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Adding_a_new_diagram_to_the_architecture_file" label="Adding a new diagram to the architecture file">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Adding_the_creation_command" label="Adding the creation command"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Sirius_session_management" label="Sirius session management">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Initialization" label="Initialization"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#EditingDomain" label="EditingDomain"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#API_To_find_creatable_Sirius_Diagram_Prototype" label="API To find creatable Sirius Diagram Prototype"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Common_Diagram" label="Common Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#How_to_get_the_semantic_EObject_from_a_Sirius_EditPart" label="How to get the semantic EObject from a Sirius EditPart"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ModelExplorer_Synchronization_with_a_Papyrus_Sirius_Diagram" label="ModelExplorer Synchronization with a Papyrus Sirius Diagram"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Common_concepts" label="Common concepts">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Common_services" label="Common services"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Rotative_Images" label="Rotative Images"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Type_Verification" label="Type Verification"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Activity_Diagram" label="Activity Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ActivityDiagramServices" label="ActivityDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ActivityDomainBasedEdgeServices" label="ActivityDomainBasedEdgeServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ActivityDropBehaviorProvider" label="ActivityDropBehaviorProvider"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ActivityFeatureProvider" label="ActivityFeatureProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Activity" label="Activity"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes" label="Display Applied Stereotypes"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Pin_synchronization" label="Pin synchronization"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Note_on_DecisionNode" label="Note on DecisionNode"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Container_mappings_for_nodes" label="Container mappings for nodes"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#DirectEdit_on_ActivityEdge" label="DirectEdit on ActivityEdge"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Class_Diagram" label="Class Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_2" label="Services"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_2" label="Description"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Communication_Diagram" label="Communication Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_3" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#CommunicationDiagramServices" label="CommunicationDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#CommunicationDropBehaviorProvider" label="CommunicationDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_3" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Communication" label="Communication"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_2" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_2" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Component_Diagram" label="Component Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_4" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ComponentDiagramServices" label="ComponentDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ComponentDiagramDropBehaviorProvider" label="ComponentDiagramDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_4" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Component" label="Component"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_3" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_3" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Composite_Structure_Diagram" label="Composite Structure Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_5" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#CompositeStructureDiagramServices" label="CompositeStructureDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#CompositeStructureDropBehaviorProvider" label="CompositeStructureDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_5" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Composite_structure" label="Composite structure"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_4" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_4" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Deployment_Diagram" label="Deployment Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Specific_Figure_and_EditParts" label="Specific Figure and EditParts"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_6" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#DeploymentDiagramServices" label="DeploymentDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#DeploymentDropBehaviorProvider" label="DeploymentDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_6" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Deployment" label="Deployment"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_5" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_5" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Package_Diagram" label="Package Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_7" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#PackageDiagramDropBehaviorProvider" label="PackageDiagramDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_7" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Package" label="Package"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_6" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_6" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Profile_Diagram" label="Profile Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_8" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ProfileDiagramServices" label="ProfileDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ProfileDropBehaviorProvider" label="ProfileDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_8" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Profile" label="Profile"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_7" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_7" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Sequence_Diagram" label="Sequence Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Ordering_Principles" label="Ordering Principles">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Synchronized_message" label="Synchronized message"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#UML_Metamodel_limitation" label="UML Metamodel limitation"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#EAnnotations" label="EAnnotations"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Papyrus_Sequence_Debug_View" label="Papyrus Sequence Debug View"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_9" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramServices" label="SequenceDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramDropBehaviorProvider" label="SequenceDiagramDropBehaviorProvider"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramOrderServices" label="SequenceDiagramOrderServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramSemanticCandidatesServices" label="SequenceDiagramSemanticCandidatesServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramObservationServices" label="SequenceDiagramObservationServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#SequenceDiagramUMLLabelServices" label="SequenceDiagramUMLLabelServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Specific_ordering_services" label="Specific ordering services"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_9" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Reorder" label="Reorder"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Observation_points" label="Observation points"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Semantic_elements_creation" label="Semantic elements creation"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Creation_and_deletion_of_Elements" label="Creation and deletion of Elements"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Specific_Edit_Part_provider" label="Specific Edit Part provider"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#State_Machine_Diagram" label="State Machine Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_10" label="Services"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_10" label="Description"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Use_Case_Diagram" label="Use Case Diagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Services_11" label="Services">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#UseCaseDiagramServices" label="UseCaseDiagramServices"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#UseCaseDropBehaviorProvider" label="UseCaseDropBehaviorProvider"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Description_11" label="Description">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Use_Case" label="Use Case"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Qualified_Name_8" label="Display Qualified Name"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Display_Applied_Stereotypes_8" label="Display Applied Stereotypes"></topic>
+		</topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Xtext_integration" label="Xtext integration"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Tests" label="Tests">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#How_to_ensure_new_plugins.2Ffeatures_are_well_configured.3F" label="How to ensure new plugins/features are well configured?"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#Test_coverage" label="Test coverage"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#ClassDiagram" label="ClassDiagram">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-devDoc.html#AssociationClass" label="AssociationClass"></topic>
+	</topic>
+	<anchor id="additions"/>
+</toc>

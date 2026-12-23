@@ -1,0 +1,178 @@
+Signature-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: NLNQMI0Efajy2CtEls4vqMLByP/pHeNC0zrS04FTnyo=
+SHA-256-Digest-Manifest-Main-Attributes: d8UyJk2mmQfHuX4sGnKeSccmYlHn87L
+ hUsckwSQygpU=
+
+Name: plugin.xml
+SHA-256-Digest: UzPl4tKGTyugTcn17Gn7f9phWLUjKi+nnvMIfV/FDZo=
+
+Name: image/user/browseButtonMultiRefWithoutContainment.png
+SHA-256-Digest: eBY+Y3FO/CVGfTK+KSBzOvBHuo8Hr6MAJaDHjRqJMJU=
+
+Name: image/dev/containerBorderControl_PropertiesView.png
+SHA-256-Digest: ck2Ang6i7WZMdu1BHC7X3HVLpvPXPW2HzcIzOeksBr0=
+
+Name: image/user/syntax_validation_example_integer.png
+SHA-256-Digest: Jyikovt6/lb6gVWQJaw4L+J9b3uqgM4koRUICsIaBfw=
+
+Name: image/user/multi-valuedReferenceWithContainment_example.png
+SHA-256-Digest: Khhgpkp5X8Kl86JS4fff2WfKwRMpsgXcjZjb1wV0gaM=
+
+Name: image/user/expressionLanguageWidget_editDialog.png
+SHA-256-Digest: aR/3Rtcufp84dTQlDTb4qhZi6nWD7c+QekmeqQXBMDo=
+
+Name: image/user/multiplicityWidget_example.png
+SHA-256-Digest: T7EZcDwpB9o48Rsv6N9WQ0Q4u6CzCZcpNKVRsX8j18k=
+
+Name: plugin.properties
+SHA-256-Digest: tzay0Ge8rsYIqBcJPRX7rPsp+o5VgkkaKnGveeRvgmc=
+
+Name: image/user/editButtonDialog.png
+SHA-256-Digest: lxg7vpjZbU0udNLPF0O7NglrXaRASJszKD59gnAS7zY=
+
+Name: image/user/mono-valuedReferenceWithoutContainment_example.png
+SHA-256-Digest: jjAft2r8P30vHFnGp04f5qvai4n4O3Ir0l7c0Cc2y00=
+
+Name: image/user/syntax_validation_example_multiplicity_element.png
+SHA-256-Digest: pYk1vMJ1c+vs9wQXtdT27QtPqF5g/MZzAKtwoxlq1mU=
+
+Name: image/dev/languageExpression_popupWidget_VSM.png
+SHA-256-Digest: 7CBw/bVLoSsRfWGHuHsvNMWg+mkbSqjz4zxZZd7J/O4=
+
+Name: image/user/syntax_validation_example_real.png
+SHA-256-Digest: gMC2v6mx3jQlcuINZ3pkuLWHJGD+uDLGiGiEck5KlsY=
+
+Name: image/user/multi-valuedReferenceWithoutContainment_example.png
+SHA-256-Digest: b6kaPu0f/cC1Ur87kVTncvvu1cxq7LosRYWv1FH805s=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-userD
+ oc.html
+SHA-256-Digest: RwIAHKpphsiqRMoGXTA2VV3L1mjeUb0MwGjW2pBqzF0=
+
+Name: image/user/syntax_validation_example_unlimited_natural.png
+SHA-256-Digest: jIh0e9yTSOCIEmXmatBYi2JviBR3lDyyLalHM/kongE=
+
+Name: image/dev/papyrusReferenceWidget_PropertiesView.png
+SHA-256-Digest: H6sUpOZ2TSJq4r1xG1Alefvp5l104azm4kexP9ydjlY=
+
+Name: image/user/multipleSelection_example1.png
+SHA-256-Digest: ibMXipW4SImtRRK9u5H8dl1qAiZY/74zrM6AtSsVJTg=
+
+Name: image/dev/containerBorderControl.png
+SHA-256-Digest: OhswZCDmEVl9tBzRPFEOObIeAebg7lNn5XrWAuzyDOg=
+
+Name: image/user/addWizardDialog.png
+SHA-256-Digest: GSHklEKTWoek4r3TrLxsaCNV34cGwRyKYhbl6nQWPps=
+
+Name: image/user/InputContentReferenceWidget_example.png
+SHA-256-Digest: 69w8WTwsqd1BRmdu0yet5xJ3OXajhZQnJScxME23fHg=
+
+Name: image/user/addButtonMultiRefWithoutContainmentPage3.png
+SHA-256-Digest: V3tDVHL7XeLVqJ6OTJdsSi21Qe2GkAcFddqcwCJZlO0=
+
+Name: image/dev/stereotypeApplication_popupWidget_VSM.png
+SHA-256-Digest: OWMxPUtQHg4oHwtn/bNQvuzAED/IASBRqA/SsEnPrc4=
+
+Name: META-INF/maven/org.eclipse.papyrus/org.eclipse.papyrus.sirius.prop
+ erties.doc/pom.properties
+SHA-256-Digest: hXWEqWp1vbwfB77piKdZQzKIGRn4EpxCIhfVESXxAl4=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-devDo
+ c-main-toc.xml
+SHA-256-Digest: eQmfEx4s2e9HTN/IKNMRTYsC5gzWT6KMSjySoGJOyBQ=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-devDo
+ c.html
+SHA-256-Digest: DhkE3A7wJnqUroQ+d+7vGA6vaRJebbiSxKfJFavQw7g=
+
+Name: image/user/modelExplorer_advancedTab.png
+SHA-256-Digest: m8PhXrpYTfMBbSoKOiyxU/K4nusDHx0qeJ0C1NcaY68=
+
+Name: image/user/addButtonMultiRefWithoutContainmentPage1.png
+SHA-256-Digest: AfL/d3XQK//rLm6oYSkQAgqyKfIjcleIv6BBuLxn2Tw=
+
+Name: image/user/mono-valuedReferenceWithoutContainment_browse.png
+SHA-256-Digest: 8sYsq9ouxqLP+8aogwfxy+P9y7U8L0EY40zGWCVVkjc=
+
+Name: image/user/addButtonMultiRefWithoutContainmentPage2.png
+SHA-256-Digest: 4tPMGxdqa/pakQ8Sh/LDQQgYwEljgtzkYxds4he/zXA=
+
+Name: META-INF/maven/org.eclipse.papyrus/org.eclipse.papyrus.sirius.prop
+ erties.doc/pom.xml
+SHA-256-Digest: 0Bp0wDkQIG3mC485kafiXDD7nZUBftG9oSZU+zXOcY0=
+
+Name: image/dev/papyrusReferenceWidget.png
+SHA-256-Digest: es4BxYZZC8DvM8WHrd0pSeJSJO5e5Bw66mkcRoNn4+Y=
+
+Name: image/user/mono-valuedReferenceWithContainment_example.png
+SHA-256-Digest: WqSHV+E5qBQ2Qstd1Ds4LiR3a68P3+ayi6INePlYH2g=
+
+Name: image/user/syntax_validation_example_name.png
+SHA-256-Digest: uUXlUJ9l155IKZn/a1tamgqpvbNiuXMcDzYbOOxGaZw=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-main-
+ toc.xml
+SHA-256-Digest: GCvCxXVqwNSSo9m9/KaZVql1gZPdoqeBzwqrJ8Qn1mQ=
+
+Name: image/user/profileApplicationWidget_applyRegisteredProfileDialog.p
+ ng
+SHA-256-Digest: O+8N3SubO6vI5+pnB0zsA36kce59P4BN9BFMVBYJ75M=
+
+Name: image/user/profileApplicationWidget_example.png
+SHA-256-Digest: 07v/OvWMxmIpx/JCbLtffzLKUg9t3dLkFUMG0P5eZL4=
+
+Name: image/user/multipleSelection_example2.png
+SHA-256-Digest: FCOoa2GHziqFdYZM+vMIo9FjnykGBCTpOmTHO7gb4hk=
+
+Name: image/user/expressionLanguageWidget_browseDialog.png
+SHA-256-Digest: iXrGLHQo2ihzhGEqBQ70qIyDWINkAQmwQUQJ4IBHxyc=
+
+Name: about.html
+SHA-256-Digest: 0XxrYWQm55Cn9HkWOLRc/D+WF9w/ZobwpovNo1CJ1bc=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-devDo
+ c-toc.xml
+SHA-256-Digest: fyIj4Ca9uwX4bJMXTcoXjsAQul0+jKgqWfCUr1ozN3I=
+
+Name: image/user/semanticTabPreference.png
+SHA-256-Digest: Vk51EefJPr8oBMO7cMZSaO3t+P6Xo7iX61rsTyrG4o4=
+
+Name: image/user/stereotypeApplication_example.png
+SHA-256-Digest: 5Lin5maR6pgjHpe93rBGC7rcZqQ41QI5IyoPBqqdv2A=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-userD
+ oc-main-toc.xml
+SHA-256-Digest: F+lnCRJBzkmTuyo6c9MPy60evPcmkz6fJkGQc3Toum0=
+
+Name: image/user/expressionLanguageWidget_OCL_example.png
+SHA-256-Digest: m0o+slF4nB/rEWfu8qkXPzOjhdoh2lFlLgCPHEl6Obg=
+
+Name: image/dev/containerBorderControl_emptyStringResult.png
+SHA-256-Digest: 2Fb2WL68j+2FqOJXOVY3m4x6npNw0xUp3GOwIsuS4qc=
+
+Name: image/dev/profileApplication_popupWidget_VSM.png
+SHA-256-Digest: 8jhr9PujsFdimSDWpQjJU+3zzmeWa1Yi9peYRXFHCaQ=
+
+Name: image/dev/inputContentPapyrusReferenceWidget.png
+SHA-256-Digest: ZtHrdYfP4udfoTgHiKoeWyl4wbnE29WTG71R42BmCE8=
+
+Name: image/user/profileApplicationWidget_applyProfileDialog.png
+SHA-256-Digest: 2VzjgnS+s/PfTzdTl8o6BxIYL5A3bpvRjeVorv7QKwI=
+
+Name: image/dev/containerBorderControl_result.png
+SHA-256-Digest: y82Pk27bAJIZ731+C0Sy5L0o4OOza3CvJyuu/WRry1Y=
+
+Name: image/user/siriusRepresentation_semanticTab.png
+SHA-256-Digest: hMGzy1qIi5+TI8GI4JiIdacPLlf/o4oyJ6xzwkZ0KKY=
+
+Name: target/site/generated-eclipse-help/papyrus-sirius-properties-userD
+ oc-toc.xml
+SHA-256-Digest: yH7AA7n5rgL4aMmf3KclH2YmLovTEGUx8R2A4/IcPf0=
+
+Name: image/user/addButtonDialog.png
+SHA-256-Digest: 4J7W3DhLjQuFMcDbpOAplz9gJDThp7MvykqC2oYaqFE=
+
+Name: image/user/activateEEFpreference.png
+SHA-256-Digest: HtjjXs5Du/YBNA12kPgOKEWPQcnchGsuQAgeDFdBNxE=
+

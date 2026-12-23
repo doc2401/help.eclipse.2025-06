@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<toc topic="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html" label="papyrus-sirius-properties-userDoc">
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html" label="Introduction"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Apply_EEF_properties_view" label="Apply EEF properties view"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Legacy_Semantic_Tabs" label="Legacy Semantic Tabs"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Custom_widgets" label="Custom widgets">
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Papyrus_Reference_widget" label="Papyrus Reference widget">
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Multi-valued_references_with_containment" label="Multi-valued references with containment"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Multi-valued_references_without_containment" label="Multi-valued references without containment"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Mono-valued_references_with_containment" label="Mono-valued references with containment"></topic>
+			<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Mono-valued_references_without_containment" label="Mono-valued references without containment"></topic>
+		</topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Input_Content_Papyrus_Reference_Widget" label="Input Content Papyrus Reference Widget"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Language_Expression_widget" label="Language Expression widget"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Profile_Application_Widget" label="Profile Application Widget"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Multiplicity_Widget" label="Multiplicity Widget"></topic>
+		<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Stereotype_Application_Widget" label="Stereotype Application Widget"></topic>
+	</topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Simultaneous_multiple_selection" label="Simultaneous multiple selection"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-userDoc.html#Syntax_validation" label="Syntax validation"></topic>
+	<anchor id="additions"/>
+</toc>

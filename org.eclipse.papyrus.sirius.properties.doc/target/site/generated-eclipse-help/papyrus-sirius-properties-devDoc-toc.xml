@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<toc topic="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html" label="papyrus-sirius-properties-devDoc">
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html" label="Introduction"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Papyrus_Reference_Widget" label="Papyrus Reference Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Input_Content_Papyrus_Reference_Widget" label="Input Content Papyrus Reference Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Container_Border_Control" label="Container Border Control"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Language_Expression_Widget" label="Language Expression Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Profile_Application_Widget" label="Profile Application Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Multiplicity_Widget" label="Multiplicity Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Stereotype_Application_Widget" label="Stereotype Application Widget"></topic>
+	<topic href="target/site/generated-eclipse-help/papyrus-sirius-properties-devDoc.html#Handling_conflicts_with_model_changes" label="Handling conflicts with model changes"></topic>
+	<anchor id="additions"/>
+</toc>

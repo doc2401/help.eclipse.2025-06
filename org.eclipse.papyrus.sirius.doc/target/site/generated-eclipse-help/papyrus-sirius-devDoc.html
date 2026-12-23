@@ -1,0 +1,1188 @@
+<?xml version='1.0' encoding='utf-8' ?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+		<title>papyrus-sirius-devDoc</title>
+	</head>
+	<body>
+		<h1 id="Papyrus-Sirius_Developer_Guides">Papyrus-Sirius Developer Guides</h1>
+		<p>Basically, the developement rules are the same than for Papyrus.</p>
+		<h2 id="Java_Code_Style">Java Code Style</h2>
+		<p>The recommendation are almost the same than for Papyrus. We reuse its Code Style configurations for 
+			<b>Clean Up</b> and 
+			<b>Formatter</b>.
+			Concerning the 
+			<b>Code Templates</b>, we did these changes: 
+		</p>
+		<ul>
+			<li>Comment &gt; Files : we register the Papyrus default file header</li>
+			<li>Comment &gt; Types : we removed the @{user} </li>
+			<li>Comment &gt; Modules : we removed the @{user} </li>
+			<li>Code &gt; Constructor, we removed the todo</li>
+		</ul>
+		<p>These 3 templates files are stored into the git org.eclipse.papyrus-sirius, into the folder 
+			<b>releng-sirius/templates</b>.
+		</p>
+		<h2 id="Plug-in_Preferences">Plug-in Preferences</h2>
+		<p>We provide pre-configured preferences files to copy in the .settings folder (it is a hidden folder by default) in each new plugin. There are 6 files to copy: </p>
+		<ul>
+			<li>org.eclipse.core.resources.prefs</li>
+			<li>org.eclipse.core.runtime.prefs</li>
+			<li>org.eclipse.jdt.core.prefs</li>
+			<li>org.eclipse.jdt.ui.prefs</li>
+			<li>org.eclipse.pde.api.tools.prefs</li>
+			<li>org.eclipse.pde.prefs</li>
+		</ul>
+		<p>These preferences files can be copied from 
+			<b>releng-sirius/preferences</b> into the 
+			<b>.setting</b> folder of your new plugin.
+		</p>
+		<h2 id="Eclipse.ini">Eclipse.ini</h2>
+		<p>Add your user name as vmargs argument like that in order to get a nice file header for the new creted file: </p>
+		<p>
+			<i>-vmargs</i>
+		</p>
+		<p>
+			<i>-Duser.name=John Doe (Company) &lt;john.doe@company.com&gt;</i>
+		</p>
+		<h2 id="Manifest.ini">Manifest.ini</h2>
+		<p>Rules:</p>
+		<ul>
+			<li>we avoid to use 
+				<b>Import Package</b>
+			</li>
+			<li>each dependency is defined with a min and max values</li>
+			<li>the dependencies are sorted by alphabetical order</li>
+		</ul>
+		<h1 id="Architecture_of_Papyrus-Sirius">Architecture of Papyrus-Sirius</h1>
+		<p>This framework has been developed to be used only when a sirius diagram is opened.</p>
+		<h2 id="Git_Architecture">Git Architecture</h2>
+		<ul>
+			<li>
+				<b>plugins/editor</b>
+				<ul>
+					<li>
+						<b>org.eclipse.papyrus.sirius.editor</b>: plugin handling sirius diagram views and session management
+					</li>
+					<li>
+						<b>modelexplorer</b>:contains code allowing to display and use sirius diagram in the papyrus model explorer
+					</li>
+					<li>
+						<b>properties</b>: contains code to visualize the properties of sirius diagrams 
+					</li>
+					<li>
+						<b>representation</b>: contains the code to create sirius diagram views
+					</li>
+					<li>
+						<b>representation.architecture</b>: contains the code to create specific sirius diagram
+					</li>
+					<li>
+						<b>representation.edit</b>: plugin defining sirius diagram prototype
+					</li>
+					<li>
+						<b>sirius</b>: plugin containing sirius services to handle session
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>plugins/uml/</b>
+				<ul>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml</b>: contains Papyrus Architecture contributions for UML and Sirius: elementTypes and EMF-Facet customization for Sirius Diagram 
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.activity</b>: contains activity diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.architecture</b>: contains the UML Sirius diagram contributions for the Papyrus Architecture Framework
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.clazz</b>: contains class diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.common</b>: contains all the common services that can be used by all diagrams 
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.communication</b>: contains communication diagram description and services 
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.component</b>: contains component diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.compositestructure</b>: contains composite structure diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.deployment</b>: contains deployment diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.pkg</b>: contains package diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.profile</b>: contains profile diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.statemachine</b>: contains statemachine diagram description and services
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.textedit</b>: contains customization to use Papyrus XText grammar inside Papyrus Sirius Diagram
+					</li>
+					<li>
+						<b>org.eclipse.papyrus.sirius.uml.diagram.usecase</b>: contains use case diagram description and services
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<h1 id="odesign_file_conception_rules">odesign file conception rules</h1>
+		<p>The Papyrus user is used to non-synchronized diagrams. Hence, while developing the Sirius Diagram, we must consider them as not synchronized by default. We advise you to set the Sirius synchronization preferences to false and to show the synchronization marker to always display the status (synchronized/unsynchronized) of the diagram.</p>
+		<p>
+			<img border="0" src="../../../image/dev/Sirius_Diagram_Synchonization_Preference.png"/>
+		</p>
+		<p>To ease development and review, we decided to follow conception rules for odesign file: </p>
+		<ul>
+			<li>structure of the odesign:
+				<ul>
+					<li>almost all elements are organized by alphabetical order (following the label displayed in the odesign editor)</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>id</i> field rules:
+				<ul>
+					<li>doesn't contents space</li>
+					<li>contains the name of the semantic element</li>
+					<li>tool for creation must be named following this pattern 
+						<i>CreateXXXTool</i>
+					</li>
+					<li>tool for semantic drop must be named following this pattern 
+						<i>SemanticXXXDrop</i>
+					</li>
+					<li>tool for graphical drop must be named following this pattern 
+						<i>GraphicalXXXDrop</i>
+					</li>
+					<li>mapping representing a label node must be suffixed with 
+						<i>LabelNode</i>
+					</li>
+					<li>mapping representing a compartment node must be named like this: 
+						<i>parentMappingName</i> + 
+						<i>ElementNames</i>(plural form) + 
+						<i>Compartment</i>, example: 
+						<b>CD_ClassAttributesCompartment</b>
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>label expression</i> field rule:
+				<ul>
+					<li>create an optional layer, applied by default, named 
+						<b>AppliedStereotypeLayer</b>,
+					</li>
+					<li>create an optional layer named 
+						<b>QualifiedNameLayer</b>,
+					</li>
+					<li>declares the Sirius Service 
+						<b>org.eclipse.papyrus.sirius.uml.diagram.common.core.services.UMLLabelService</b>,
+						<ul>
+							<li>this service uses the previous layer to build a label with/without the applied stereotypes and the qualified name of the element</li>
+							<li>this service uses the internationalization feature provided by Papyrus</li>
+							<li>this service build complex label like : '&lt;&lt;keyword&gt;&gt; &lt;appliedStereotype&gt; labelOfTheElement', where 'labelOfTheElement' can also be a specific construction, like for UML Property: 'name: type [0..*]',</li>
+						</ul>
+					</li>
+					<li>for nodes used inside a 
+						<i>Compartment List</i>, we want a single line label, so we use the service method 
+						<b>buildSingleLineLabel(Element element, DDiagram diagram)</b>, 
+						<ul>
+							<li>in this case, we never use the qualified name label,</li>
+						</ul>
+					</li>
+					<li>for others figures, we want a multiline label, so we use 
+						<b>buildMultilineLabel(Element element, DDiagram diagram)</b>,
+					</li>
+					<li>this service uses the internationalization feature provided by Papyrus</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>icon</i> rules:
+				<ul>
+					<li>the path of the icon of semantic UML element must be something like 
+						<b>/org.eclipse.uml2.uml.edit/icons/full/obj16/xxx.yyy</b> each time it exists. We must avoid duplicate icons when it is not necessary.
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>node</i> rules:
+				<ul>
+					<li>Nodes must be defined as 
+						<i>Unsynchronizable</i>, documented exceptions are allowed.
+					</li>
+					<li>The field 
+						<i>semantic candidates expression</i> must be filled (avoiding eAllContents).
+						<ul>
+							<li>Typically for ClassDiagram, the expression returns all Constraints found in the Package (diagram background) and in its sub-elements to avoid that a Constraint disappears after creating a ContextLink (ContextLink changes the containments of the Constraint).</li>
+						</ul>
+					</li>
+					<li>All nodes containing objects must have compartments, these compartments are synchronized when they represent the contents of a feature.</li>
+					<li>Each semantic element represented as a node must have its own mapping (we want to avoid reuse at this level,e.g. Interface and Class have their own mapping).</li>
+					<li>Nodes must be defined at root level (or in a fake container for validation purposes). We avoid defining nodes inside another nodes. We want to avoid to reuse a mapping defined inside another element. The fake containers be named like this : 
+						<b>DIAGRAM_TRIGRAM + _SHARED_ + xxx</b>. In ClassDiagram 
+						<b>xxx</b> represents the name of the owningFeature, ie 
+						<b>CD_SHARED_OwnedAttribute</b>.
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>edge</i> rules:
+				<ul>
+					<li>all edges must be declared 
+						<i>Unsynchronizable</i> (documented exceptions are allowed).
+					</li>
+					<li>the field 
+						<i>semantic candidates expression</i> must be filled (avoiding eAllContents) and provides owned edges (and sometimes indirectly) by the element represented by the diagram background.
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>palette</i> rules:
+				<ul>
+					<li>the palette description is given by two folders, one for nodes, named 
+						<b>Nodes</b>, one for edges, named 
+						<b>Edges</b>.
+					</li>
+					<li>in these folders, the tools should be sorted alphabetically, but the organization also depends on the frequency of use of each element.</li>
+					<li>the label of elements in the palette must have spaces when they have a composed name: 
+						<b>Data Type</b> instead of 
+						<b>DataType</b>, 
+						<b>Duration Observation</b> instead of 
+						<b>DurationObservation</b>
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>reconnect</i> rules:
+				<ul>
+					<li>The reconnect tools are defined in a folder called 
+						<i>Reconnect</i>.
+					</li>
+					<li>The id of each tool follows this pattern: 
+						<i>ReconnectXXXSource</i> for the tool reconnecting the source of an XXX element, and 
+						<i>ReconnectXXXTarget</i> for a the tool reconnecting its target.
+					</li>
+					<li>The reconnect tool must also update the containment of the reconnected link when required. We decided that the owner of a link is given by its source (the source itself, or its nearest 
+						<i>Package</i> or an other element, depending of the containement feature of the link).
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>'drop' rules:
+				<ul>
+					<li>There are 2 kinds of drop : the semantic drop (from the ModelExplorer) and the graphical drop (inside the diagram).</li>
+					<li>The drop tools are defined inside 2 folders : the 
+						<i>SemanticDrop</i> folder and the 
+						<i>GraphicalDrop</i> folder.
+					</li>
+					<li>The id of each tool follows this patten : 
+						<i>SemanticXXXDrop</i> or 
+						<i>GraphicalXXXDrop</i>.
+					</li>
+					<li>Only one semantic drop per semantic element is accepted, the tool can work on several mapping (in ClassDiagram, 
+						<b>SemanticPrimitiveTypeDrop</b>, works with 2 mappings representing a 
+						<b>PrimitiveType</b>.
+					</li>
+					<li>Only one graphical drop per semantic element is accepted.</li>
+					<li>The 
+						<i>precondition</i> rule must check the type of dropped element with self.oclIsTypeof(uml::XXX), to ensure that only one drop tool can be activated for the element.
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>edition</i> rules:
+				<ul>
+					<li>The tools used for edition are described in the folder 
+						<i>F2_Edition</i>.
+					</li>
+					<li>The id of these tools follows this pattern: 
+						<i>metaclassName</i> + 
+						<i>_</i> + 
+						<i>editedFeature</i> + 
+						<i>_</i> + 
+						<i>EditionTool</i>, example : 
+						<b>Comment_body_EditionTool</b> and 
+						<b>NamedElement_name_EditionTool</b>.
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>delete</i> rules:
+				<ul>
+					<li>delete actions are defined in the folder 
+						<i>DeleteActions</i>
+					</li>
+					<li>the odesign declares the java service 
+						<b>org.eclipse.papyrus.sirius.uml.diagram.common.services.SemanticDeletionService#</b> in charge of the semantic deletion
+					</li>
+					<li>each diagram must provide a Delete action using the previous service with the call 
+						<b>element.deleteElement(elementView)</b>
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<i>validation</i> rules:
+				<ul>
+					<li>the *.odesign files must be valid (using EMF Validation)</li>
+				</ul>
+			</li>
+		</ul>
+		<ul>
+			<li>Sirius Services rules:</li>
+		</ul>
+		<p>Developing the class diagram it appeared that it is often easier to call a java service instead of writing aql rules. As we created the same methods for each semantic element, we follow a common pattern for the naming of these methods. Each method must be prefixed by the managed metaclass (see 
+			<b>org.eclipse.papyrus.sirius.uml.diagram.clazz.services.ClassDiagramServices</b>). For the 
+			<i>UML::Abstraction</i> we have these methods:
+		</p>
+		<ul>
+			<li>
+				<ul>
+					<li>abstraction_getSemanticCandidates(EObject)</li>
+					<li>abstraction_canReconnectSource(Element, Element)</li>
+					<li>abstraction_canReconnectTarget(Element, Element)</li>
+					<li>abstraction_reconnectSource(Element, Element, Element)</li>
+					<li>abstraction_reconnectTarget(Element, Element, Element)</li>
+					<li>association_getSemanticCandidates(EObject)</li>
+				</ul>
+			</li>
+		</ul>
+		<p>NB: Currently these methods, for each UML Element, are in the ClassDiagramServices. In the future, we will probably create a java class for each semantic element, and the 
+			<b>ClassDiagramServices</b> will delegate to these classes. This point is still open for a discussion, because we are also thinking about a connection to the Papyrus Edition Service and it could be redundant.
+		</p>
+		<h2 id="Mapping_for_elements_defined_outside_of_the_current_diagram_context">Mapping for elements defined outside of the current diagram context</h2>
+		<p>To be able to represent UML Elements located outside of the diagram context, we created specific mappings. These mappings are defined as 
+			<i>Not Synchronized</i> in order to avoid to reveal all outside elements on the diagram when the user uses a 
+			<i>Synchronized</i> diagram. To get the expected result, we created:
+		</p>
+		<ul>
+			<li>a new service providing methods named 
+				<b>getOutside{MetaclassName}</b>, used by the field 
+				<i>semantic Candidates Expression</i> (named 
+				<i>org.eclipse.papyrus.sirius.uml.diagram.clazz.services.ClassDiagramOutsideMappingServices</i> for ClassDiagram);
+			</li>
+			<li>new 
+				<i>Not Synchronized</i> mappings for nodes, named 
+				<b>CD_NOT_SYNC_{MetaclassName}</b>;
+			</li>
+			<li>all these mapping re-use the compartments used by their equivalent 
+				<i>Unsynchronizable</i> version;
+			</li>
+			<li>all these mapping use a specific 
+				<i>semantic Candidates Expression</i> called 
+				<b>getOutside{MetaclassName}</b>;
+			</li>
+			<li>all previous semantic drops have been modified to include this condition 
+				<b>not self.isOutsideOfTheDiagramContext(newViewContainer)</b>;
+			</li>
+			<li>new semantic drops have been added and use this condition: 
+				<b>self.isOutsideOfTheDiagramContext(newViewContainer)</b>;
+			</li>
+			<li>we don't provide graphical drop for these nodes (because dropping them into an 
+				<i>inside</i> node will change the mapping to use and the dropped element will disappear of the diagram!).
+			</li>
+		</ul>
+		<p>In addition, we propose a specific appearance to these elements: </p>
+		<ul>
+			<li>the mapping takes the same appearance than others, but with a 
+				<i>white</i> background and a 
+				<i>bold</i> and 
+				<i>gray</i> label;
+			</li>
+			<li>a 
+				<i>Style Customization</i> is defined, to get all borders in 
+				<i>gray</i> when the element is read-only;
+			</li>
+			<li>a 
+				<i>Generic Decoration</i> is defined to display a specific icon when the element is defined outside of the context of the diagram;
+			</li>
+			<li>a 
+				<i>Generic Decoration</i> is defined to display a specific icon when the element is read-only;
+			</li>
+		</ul>
+		<p>We also configure these new mappings in order to use the 
+			<i>DirectEdit</i>:
+		</p>
+		<ul>
+			<li>the 
+				<i>precondition</i> becomes : 
+				<b>aql:self.oclIsKindOf(uml::NamedElement) and not self.isReadOnly()</b>
+			</li>
+		</ul>
+		<h1 id="Sirius_viewpoint">Sirius viewpoint</h1>
+		<p>Each new diagram contribution is added in a new plugin, which contains the description of the mapping, the filters and the tools available for this diagram.</p>
+		<p>For more information about viewpoint description, you can have a look at the sirius documentation available here:
+
+			<a href="https://www.eclipse.org/sirius/doc/specifier/general/Specifying_Viewpoints.html">https://www.eclipse.org/sirius/doc/specifier/general/Specifying_Viewpoints.html</a>
+		</p>
+		<h1 id="Adding_a_new_diagram_to_the_architecture_file">Adding a new diagram to the architecture file</h1>
+		<p>The editor provided to edit the DocumentStructureTemplate metamodel is not exactly the version generated by EMF. We customized it in order to use a TransactionalEditingDomain (to ease the Papyrus integration). </p>
+		<p>When we add a new Sirius diagram, we shall create a new Sirius diagram prototype:</p>
+		<p>
+			<img border="0" src="../../../image/dev/1_ViewCreation.png"/>
+		</p>
+		<p>Once the Sirius Diagram Prototype has been created, it shall be defined as in the following picture:</p>
+		<p>
+			<img border="0" src="../../../image/dev/5_DefineRepresentation.png"/>
+		</p>
+		<p>To be able to reference the corresponding Diagram Description, it shall first be loaded in order to reference it. This can be done as in the following image:</p>
+		<p>
+			<img border="0" src="../../../image/dev/2_LoadViewpoint.png"/>
+		</p>
+		<p>And select the corresponding *.odesign file using the Browse Workspace:</p>
+		<p>
+			<img border="0" src="../../../image/dev/2_SelectOdesign.png"/>
+		</p>
+		<p>Once the Sirius Diagram Prototype has been created. We shall select on which viewpoint this representation shall be allowed. To do this, select the viewpoint and add a Representation Kinds:</p>
+		<p>
+			<img border="0" src="../../../image/dev/4_AddRespresentation.png"/>
+		</p>
+		<p>And simply select the diagram prototype that was created on the previous step.</p>
+		<p>
+			<img border="0" src="../../../image/dev/3_RegisterRepresentation.png"/>
+		</p>
+		<p>This shall be done for both Analysis and Design viewpoint.</p>
+		<h2 id="Adding_the_creation_command">Adding the creation command</h2>
+		<p>In the org.eclipse.papyrus.sirius.editor.representation.architecture plugin, a new class extending the AbstractCreateSiriusDiagramEditorCommand shall be created. This class will manage the condition of the creation of the diagram and the action to execute before creating it depending on the context.</p>
+		<h1 id="Sirius_session_management">Sirius session management</h1>
+		<h2 id="Initialization">Initialization</h2>
+		<p>We created the Papyrus service 
+			<b>org.eclipse.papyrus.sirius.editor.internal.sessions.SessionService</b> initialized during Papyrus' launch. This service is in charge creating the Sirius Session and attaching it to the edited semantic resource (uml file). This way a Sirius Session will always be accesible even if the user didn't yet created a Sirius diagram.
+		</p>
+		<h2 id="EditingDomain">EditingDomain</h2>
+		<p>To use the same transactional editing domain as other Papyrus services, we had to override the default Sirius Session and its creation process. This is done by the 
+			<b>PapyrusSessionFactory</b> which creates the 
+			<b>PapyrusSession</b> (which is just a Sirius session with the Papyrus TransactionalEditingDomain).
+		</p>
+		<p>For new services using session, it is recommanded to use the SessionService provided in the org.eclipse.papyrus.sirius.editor plugin. </p>
+		<h1 id="API_To_find_creatable_Sirius_Diagram_Prototype">API To find creatable Sirius Diagram Prototype</h1>
+		<p>From a selected EObject, we want to find all SiriusDiagramViewPrototype and store them into a list:</p>
+		<pre>List&lt;ViewPrototype&gt; data = new ArrayList&lt;&gt;();
+for (final ViewPrototype proto : PolicyChecker.getFor(selection).getPrototypesFor(selection)) {
+	if (proto instanceof SiriusDiagramViewPrototype &amp;&amp; proto.getRepresentationKind() instanceof SiriusDiagramPrototype) {
+		final SiriusDiagramViewPrototype siriusPrototype = (SiriusDiagramViewPrototype) proto;
+
+		//additional check not yet done by the PolicyChecker
+		if (siriusPrototype.canInstantianteOn(selection)) {
+			data.add(proto);
+		}
+	}
+}
+</pre>
+		<h1 id="Common_Diagram">Common Diagram</h1>
+		<h2 id="How_to_get_the_semantic_EObject_from_a_Sirius_EditPart">How to get the semantic EObject from a Sirius EditPart</h2>
+		<p>Initially, for an Editpart selected in a Sirius Diagram,  the method 
+			<b>org.eclipse.papyrus.infra.emf.utils.EMFHelper.getEObject(Object)</b> returns as EObject the Sirius diagram element representation (from the Sirius DDiagram metamodel) instead of the semantic EObject. We get this problem, because Sirius uses an intermediate metamodel (DDiagram) between the semantic element and the GMF metamodel. Consequently, the selection in the ModelExplorer and the displayed property view were never synchronized with a Sirius Diagram.
+		</p>
+		<p>To solve this problem, our class 
+			<b>org.eclipse.papyrus.sirius.editor.Activator</b> contributes to the OSGi Service 
+			<b>EObjectResolverService</b> defined by the Papyrus plugin 
+			<b>org.eclipse.papyrus.infra.emf</b>. Our resolver is the class 
+			<b>org.eclipse.papyrus.sirius.editor.internal.emf.SiriusEditPartEObjectResolver</b>.
+		</p>
+		<h2 id="ModelExplorer_Synchronization_with_a_Papyrus_Sirius_Diagram">ModelExplorer Synchronization with a Papyrus Sirius Diagram</h2>
+		<p>The selection of the ModelExplorer is propagated to the Papyrus Sirius Diagram editor (class 
+			<b>org.eclipse.papyrus.sirius.editor.internal.editor.NestedSiriusDiagramViewEditor</b>) using the interface 
+			<b>org.eclipse.papyrus.infra.widgets.util.IRevealSemanticElement</b>.
+		</p>
+		<h2 id="Common_concepts">Common concepts</h2>
+		<h3 id="Common_services">Common services</h3>
+		<ul>
+			<li>
+				<b>PapyrusSiriusTabbarContributor</b> allows to enable or deactivate tools in the sirius tabbar.
+			</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/dev/6_SiriusTabbar.png"/>
+		</p>
+		<ul>
+			<li>
+				<b>AbstractDiagramServices</b> is used to manage Label node label, node creation and node drag and drop tools.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>AddElementToDiagramServices</b> handles precondition for creation tool.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>LabelServices</b> handles direct edition of labels.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>TooltipServices</b> helps to provide a tooltip for each tools of the palette.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>DeleteFromModelHandler</b> handles the deletion of semantic element.
+			</li>
+		</ul>
+		<p>Some services class have been implemented for VSM use in AQL configuration field :</p>
+		<ul>
+			<li>
+				<b>CommonDiagramServices</b> provides common services for all the diagrams (type verification, element creation, etc). This class extends 
+				<i>AbstractDiagramServices</i>.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>DeleteServices handle</b> the deletion from model.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>DomainBasedEdgeServices</b> contains services used in VSM to represent edges. 
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>LinkRelationServices</b> contains services related to the Link relation which represents the Annotated feature relation and commented feature relation.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>NamedElementQualifiedNameProvider</b> is a provider used for QualifiedName layer to display qualified label.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>ReconnectServices</b> contains services used to check reconnection and reconnect edges. 
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>SemanticCandidatesServices</b> contains services used to retrieve semantic node and edges candidates to use for representations described in VSM.
+			</li>
+		</ul>
+		<ul>
+			<li>
+				<b>UMLLabelServices</b> contains services to display of label (with qualified name or not, with stereotype or not ...).
+			</li>
+		</ul>
+		<h2 id="Rotative_Images">Rotative Images</h2>
+		<p>An EditPart and Figure have been created to allow using a Custom Style with Bordered Nodes in the VSM (*.odesign file) in order to rotate the associated image according to the position of the Bordered Node regarding its parent. To use it, a Custom Style must be used and the id filled with the prefix "rotative:", then the page of the image. Note that only non-SVG images can be used. For instance, PNG, GIF and JPEG formats are accepted. Here is an example with the InputPin Bordered Node, by using the id "rotative:/org.eclipse.papyrus.sirius.uml.diagram.activity/icons/InputPin.png":</p>
+		<p>
+			<img border="0" src="../../../image/dev/rotativeImage_CustomStyle.png"/>
+		</p>
+		<h2 id="Type_Verification">Type Verification</h2>
+		<p>The 
+			<i>CommonDiagramServices</i> class contains the isTypeOf(Element, String) method that checks if the provided element is an instance of the provided type. This method is similar to AQL's 
+			<i>oclIsTypeOf</i> service, but it also ensures that the EPackage containing the provided element's type is the UML package. This additional check prevents clashes between classes that have the same name and are defined in package with the same name. For example, it is used to check instances of 
+			<i>PrimitiveType</i>, which is defined in both the standard UML package and the UML package from OCL (also named 
+			<i>uml</i>).
+		</p>
+		<p>This service is not necessary to specify 
+			<i>Domain Class</i> in the VSM. Domain classes are only checked against the EPackages specified in the 
+			<i>Metamodels</i> section of the representation.
+		</p>
+		<h1 id="Activity_Diagram">Activity Diagram</h1>
+		<p>The Activity diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.activity</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.activity.tests</code> plugin.</p>
+		<h2 id="Services">Services</h2>
+		<h3 id="ActivityDiagramServices">ActivityDiagramServices</h3>
+		<p>ActivityDiagramServices class handles services used by tools of the Activity diagram for the creation of some specific element. </p>
+		<p>The creation is mainly handled by the UML-Service API. Sometimes, we needed to implement some logic in that class to determine the proper containing feature according the the selected parent element.</p>
+		<p>Note that the service <code>ActivityDiagramServices.createExpansionNode</code> implements a part of the business logic that cannot be fully handled in UML-Service. 
+			Indeed, the <code>ExpansionNode</code> is referenced as input or output according to the executed tool (create InputExpansionNode or OutputExpansionNode). That reference cannot be determined in UML-Service: the UML-Service API does not allow to provide the tool being executed.</p>
+		<p>This class also provides services to retrieve semantic candidates and compute some preconditions expressions.</p>
+		<h3 id="ActivityDomainBasedEdgeServices">ActivityDomainBasedEdgeServices</h3>
+		<p>This service is a specific implementation of <code>org.eclipse.papyrus.sirius.uml.diagram.common.services.DomainBasedEdgeServices</code> to make possible the creation of InputPin and OutputPin nodes when selecting an 
+			<b>OpaqueAction</b> as source or target of the ObjectFlow.
+		</p>
+		<h3 id="ActivityDropBehaviorProvider">ActivityDropBehaviorProvider</h3>
+		<p>ActivityDropBehaviorProvider class handles services used by drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h3 id="ActivityFeatureProvider">ActivityFeatureProvider</h3>
+		<p>This class provides an implementation of UMLSwitch to retrieve the feature to use according to the semantic context and the type of the element to create.</p>
+		<p>This provider is mainly used to get the Pin feature to use according to the parent and the type of the Pin to create (input/output).</p>
+		<h2 id="Description">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_activity.odesign and contains 3 layers :</p>
+		<h3 id="Activity">Activity</h3>
+		<p>The "Activity" layer defines all the mapping and tools specific to the Activity diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and GraphicalDrop tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>The Style customization section defines customized style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure Diagram for instance, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<h3 id="Display_Qualified_Name">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display the label with Stereotype on Nodes or Edges.</p>
+		<h2 id="Pin_synchronization">Pin synchronization</h2>
+		<p>All Pins border nodes mappings are synchronized. That allows to make them visible automatically since some of them are created at the same time as the parent action.</p>
+		<h2 id="Note_on_DecisionNode">Note on DecisionNode</h2>
+		<p>A specific mapping 
+			<b>AD_DecisionNodeComment</b> has been defined to display a note attached to the DecisionNode if the feature <code>DecisionNode#decisionInput</code> is set. 
+			This mapping is always synchronized. To prevent displaying the note when the DecisionNode is not visible, a precondition checks the visibility of this one.
+		</p>
+		<p>
+			<i>Limitation: </i> When performing a 
+			<i>"Delete from diagram"</i> on a DecisionNode with a note attached to him, the 
+			<b>AD_DecisionNodeComment</b> precondition is not evaluated since Sirius does not trigger a refresh.
+			That means the Note will still be visible and need to be removed from the diagram manually with the 
+			<i>"Delete from diagram"</i> action.
+		</p>
+		<h2 id="Container_mappings_for_nodes">Container mappings for nodes</h2>
+		<p>Since Sirius cannot represent node mappings with rounded corners, we have represented most of the Action UML types (often represented with rounded corners) by containers without internal compartments.
+			The container mapping allows defining styles with rounded corners.</p>
+		<h2 id="DirectEdit_on_ActivityEdge">DirectEdit on ActivityEdge</h2>
+		<p>The ActivityEdge (ControlFlow and ObjectFlow) label displays the name, guard and weight of the ActivityEdge but the direct edit allows the name editing only.</p>
+		<h1 id="Class_Diagram">Class Diagram</h1>
+		<p>The class diagram code is located in the 
+			org.eclipse.papyrus.sirius.uml.diagram.clazz plugin.</p>
+		<h2 id="Services_2">Services</h2>
+		<ul>
+			<li>ClassDiagramServices handles services used by tools of the class diagram for creation, reconnection, etc.</li>
+		</ul>
+		<h2 id="Description_2">Description</h2>
+		<p>The diagram description is located in the papyrus_class.odesign:</p>
+		<p>The Class layer defines all the mapping and tools specific to the class diagram:</p>
+		<ul>
+			<li>NodeContainer, Node, Edge and BorderedNode mapping.</li>
+			<li>The style of each node</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The Features tool section defines the drag and drop from model and from representations, tools for the label edition and tools for deletion. </li>
+			<li>The Relationships tool section defines the reconnection tools and some deletion tools.</li>
+		</ul>
+		<h1 id="Communication_Diagram">Communication Diagram</h1>
+		<p>The Communication diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.communication</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.communication.tests</code> plugin.</p>
+		<h2 id="Services_3">Services</h2>
+		<h3 id="CommunicationDiagramServices">CommunicationDiagramServices</h3>
+		<p>CommunicationDiagramServices class handles services used by tools of the Communication diagram for the creation of some specific element. 
+			It also provides services to retrieve semantic candidates and compute some preconditions expressions.</p>
+		<h3 id="CommunicationDropBehaviorProvider">CommunicationDropBehaviorProvider</h3>
+		<p>CommunicationDropBehaviorProvider class handles services used by drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_3">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_communication.odesign and contains 3 layers :</p>
+		<h3 id="Communication">Communication</h3>
+		<p>The "Communication" layer defines all the mapping and tools specific to the Communication diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and GraphicalDrop tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>The Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<h3 id="Display_Qualified_Name_2">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_2">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display the label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Component_Diagram">Component Diagram</h1>
+		<p>The Component diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.component</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.component.tests</code> plugin.</p>
+		<h2 id="Services_4">Services</h2>
+		<h3 id="ComponentDiagramServices">ComponentDiagramServices</h3>
+		<p>ComponentDiagramServices class handles services used by tools of the Component diagram for the creation of some specific element. 
+			It also provides services to retrieve semantic candidates and compute some preconditions expressions.</p>
+		<h3 id="ComponentDiagramDropBehaviorProvider">ComponentDiagramDropBehaviorProvider</h3>
+		<p>ComponentDiagramDropBehaviorProvider class handles services used by drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_4">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_component.odesign and contains 3 layers :</p>
+		<h3 id="Component">Component</h3>
+		<p>The "Component" layer defines all the mapping and tools specific to the Component diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and GraphicalDrop tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>The Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<h3 id="Display_Qualified_Name_3">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_3">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display the label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Composite_Structure_Diagram">Composite Structure Diagram</h1>
+		<p>The Composite Structure diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.compositestructure</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.compositestructure.tests plugin</code>.</p>
+		<h2 id="Services_5">Services</h2>
+		<h3 id="CompositeStructureDiagramServices">CompositeStructureDiagramServices</h3>
+		<p>CompositeStructureDiagramServices class handles services used by tools of the Composite Structure diagram for :</p>
+		<ul>
+			<li>general creation of Node,</li>
+			<li>creation of specific Node (representing StructuredClassifier),</li>
+			<li>general creation of Edge,</li>
+			<li>creation of specific Edge (representing Dependency)</li>
+			<li>checking creation of Edge,</li>
+			<li>displaying of connector which is more complex than other edge,</li>
+			<li>detecting Port loop.</li>
+		</ul>
+		<p>Service to 
+			<b>detect Port loop</b> will check that no infinity loop exists starting from the current port.
+			A loop exists if the current port is reachable from its type, by navigation through its ports hierarchy.For instance Port 1 is owned by Class1 and it is typed by Class2 that owns a port typed by Class1.
+		</p>
+		<p>Service to detect Port loop will also display error message in error log to prevent user of the infinity loop.</p>
+		<h3 id="CompositeStructureDropBehaviorProvider">CompositeStructureDropBehaviorProvider</h3>
+		<p>CompositeStructureDropBehaviorProvider class handles services used by Drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_5">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_compositestructure.odesign and contains 3 layers :</p>
+		<h3 id="Composite_structure">Composite structure</h3>
+		<p>The "Composite structure" layer defines all the mapping and tools specific to the CompositeStructure diagram:</p>
+		<ul>
+			<li>NodeContainer, Node, Edge and BorderedNode mapping.</li>
+			<li>The style of each node</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and Graphical tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>the Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>To allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartment of container should be added in Source mapping and/or Target mapping of the Edge configuration.
+			This mechanism will display two edges on diagram :
+		</p>
+		<ul>
+			<li>one edge between container which represent Source and/or Target,</li>
+			<li>one edge between compartment of container which also represent Source and/or Target.</li>
+		</ul>
+		<p>To avoid this double representation, Precondition expression in advanced tab of the edge configuration should be completer with the following AQL expression : <code>aql:not(sourceView.isCompartmentView()) and not(targetView.isCompartmentView())</code>.</p>
+		<h3 id="Display_Qualified_Name_4">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_4">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Deployment_Diagram">Deployment Diagram</h1>
+		<p>The Deployment diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.deployment</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.deployment.tests</code> plugin.</p>
+		<h2 id="Specific_Figure_and_EditParts">Specific Figure and EditParts</h2>
+		<p>
+			<img border="0" src="../../../image/dev/3DContainer.png"/>
+		</p>
+		<p>To represent ExecutionEnvironment, Device and Node as a 3D box, we provided a specific draw2D figure: <code>CuboidSiriusDefaultSizeNodeFigure</code>. This figure overrides the <code>SiriusDefaultSizeNodeFigure</code>.
+			To achieve that, two Sirius EditPart are overriden:</p>
+		<ul>
+			<li><code>CuboidDNodeContainerEditPart</code></li>
+			<li><code>CuboidDNodeContainerInContainerEditPart</code></li>
+		</ul>
+		<p>Indeed, because of some specific behaviors following if the container is represented on the diagram or within another container, two specific EditParts implementations are defined in Sirius.</p>
+		<p>These EditParts are provided by the <code>DeploymentDiagramContainerEditPartProvider</code> through the <code>org.eclipse.gmf.runtime.diagram.ui.editpartProviders</code> extension point.</p>
+		<p>The <code>DeploymentDiagramContainerEditPartProvider</code> provides these EditPart only if the represented element type is ExecutionEnvironment, Device or a Node.</p>
+		<h2 id="Services_6">Services</h2>
+		<h3 id="DeploymentDiagramServices">DeploymentDiagramServices</h3>
+		<p>DeploymentDiagramServices class handles services used by tools of the Deployment diagram for the creation of some specific element. 
+			It also provides services to retrieve semantic candidates and compute some preconditions expressions.</p>
+		<h3 id="DeploymentDropBehaviorProvider">DeploymentDropBehaviorProvider</h3>
+		<p>DeploymentDropBehaviorProvider class handles services used by drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_6">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_deployment.odesign and contains 3 layers :</p>
+		<h3 id="Deployment">Deployment</h3>
+		<p>The "Deployment" layer defines all the mapping and tools specific to the Deployment diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and GraphicalDrop tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>The Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<h3 id="Display_Qualified_Name_5">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_5">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display the label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Package_Diagram">Package Diagram</h1>
+		<p>The Package diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.pkg</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.pkg.tests</code> plugin.</p>
+		<h2 id="Services_7">Services</h2>
+		<h3 id="PackageDiagramDropBehaviorProvider">PackageDiagramDropBehaviorProvider</h3>
+		<p>PackageDiagramDropBehaviorProvider class handles services used by drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_7">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_package.odesign and contains 3 layers :</p>
+		<h3 id="Package">Package</h3>
+		<p>The "Package" layer defines all the mapping and tools specific to the Package diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and GraphicalDrop tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+		</ul>
+		<p>As done in Composite Structure diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<h3 id="Display_Qualified_Name_6">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_6">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display the label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Profile_Diagram">Profile Diagram</h1>
+		<p>The Profile diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.profile</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.profile.tests plugin</code>.</p>
+		<h2 id="Services_8">Services</h2>
+		<h3 id="ProfileDiagramServices">ProfileDiagramServices</h3>
+		<p>ProfileDiagramServices class handles services used by tools of the Profile diagram for the creation of specific nodes as the Metaclass for instance.</p>
+		<h3 id="ProfileDropBehaviorProvider">ProfileDropBehaviorProvider</h3>
+		<p>ProfileDropBehaviorProvider class handles services used by Drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_8">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_profile.odesign and contains 3 layers :</p>
+		<h3 id="Profile">Profile</h3>
+		<p>The "Profile" layer defines all the mapping and tools specific to the Profile diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and Graphical tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>the Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure diagram or UseCase Diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<p>The Import Metaclass tool delegates to a service to open the MetaClass selection dialog. (see ProfileDiagramServices)</p>
+		<p>The 
+			<i>PRD_PrimitiveType</i> mapping uses the 
+			<i>isTypeOf</i> service in its precondition to check that the element is an instance of 
+			<i>PrimitiveType</i> and that its metaclass is defined in the UML package. This prevents clashes with the UML package defined in the OCL metamodel, which has the same name as the standard UML package (name is 
+			<i>uml</i>), and also defines a 
+			<i>PrimitiveType</i> metaclass.
+		</p>
+		<h3 id="Display_Qualified_Name_7">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_7">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Sequence_Diagram">Sequence Diagram</h1>
+		<p>The Sequence diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.sequence</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.tests</code> plugin.</p>
+		<h2 id="Ordering_Principles">Ordering Principles</h2>
+		<p>Sirius-based Sequence diagram relies on an ordered list of event-based elements to keep the graphical ordering consistent:</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_ordering.png"/>
+		</p>
+		<p>This list is provided by the <code>Ends Ordering</code> expression of the 
+			<b>SequenceDiagram</b> Description in the odesign file (<code>papyrus_sequence.odesign</code>).
+			We call these elements "
+			<i>ends</i>". They have to be an 
+			<i>EObject</i>.
+		</p>
+		<p>For each sequenced element (ExecutionSpecification, StateInvariant, Message, ...), 
+			<i>start</i> and 
+			<i>finish</i> ends must be defined. They are identified by the <code>Starting End Finder Expression</code> and <code>Finishing End Finder Expression</code> fields in the odesign.
+		</p>
+		<p>The ordering of the previous screenshot is the following (displayed by using the 
+			<i>Papyrus Sequence Debug View</i>):
+		</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_eannotation_async.png"/>
+		</p>
+		<p>The first element represents the 
+			<i>start</i> of the ExecutionSpecification, is followed by the send and receive ends of the message and then by the 
+			<i>finish</i> of the ExecutionSpecification.
+		</p>
+		<p>
+			<b>Key points:</b>
+		</p>
+		<ul>
+			<li>The Sequence diagram needs to know the general ordering of all ends. It is a global list of EObject expressed by the <code>Ends Ordering</code> expression defined on the SequenceDiagram in the odesign.</li>
+			<li>Each graphical element (represented by a mapping in the odesign) must provide the expressions to retrieve its start and finish ends (send or receive events for a message).</li>
+			<li>The general ordering must contains only and all ends computed by mapping description of odesign representations.</li>
+			<li>See <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.services.SequenceDiagramOrderServices#getEndsOrdering(Interaction, List&lt;EObject&gt;)</code> </li>
+		</ul>
+		<h3 id="Synchronized_message">Synchronized message</h3>
+		<p>Synchronized messages are represented as follow:</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_sync.png"/>
+		</p>
+		<p>In UML model, receive event of a synchronized message is the same as the start event of an execution. The send event of return message is the same as the finish event of execution.
+			To do so, the execution references events of related messages:</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_eannotation_sync.png"/>
+		</p>
+		<p>Odesign expressions must provide the same EAnnotation instance for Messages and related Execution ends.</p>
+		<h3 id="UML_Metamodel_limitation">UML Metamodel limitation</h3>
+		<p>Ideally, ordering elements should be part of the meta-model but UML meta-model lacks information Sirius descriptions need. Some implemented UML elements lack finishing indication : Combined Fragment and State Invariant..</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_combined_fragment_parallel_execution.png"/>
+		</p>
+		<p>In the example above, the Sequence diagram needs to know if the execution 
+			<i>start</i> or 
+			<i>finish</i> is before, within or after the combined fragment range:
+		</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_combined_fragment_parallel_execution_eannotations.png"/>
+		</p>
+		<p>To do so, the ordering elements are represented and persisted by using 
+			<i>EMF</i> 
+			<i>EAnnotations</i> in the 
+			<i>Interaction</i> root element.
+		</p>
+		<h3 id="EAnnotations">EAnnotations</h3>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_eannotations.png"/>
+		</p>
+		<p>All EAnnotations are stored in a parent EAnnotation attached to the root 
+			<i>Interaction</i>. The source of this annotation is <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.end</code>.
+			The constant is defined in <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.services.SequenceDiagramOrderServices.ORDERING_ANNOTATION_SOURCE</code>
+		</p>
+		<p>At runtime, the list of EAnnotation instances can be retrieved using the 
+			<i>Papyrus Sequence Debug View</i>.
+		</p>
+		<h2 id="Papyrus_Sequence_Debug_View">Papyrus Sequence Debug View</h2>
+		<p>This specific Debug view is provided by the <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.debug</code> plugin in the 
+			<i>Toolsmith</i> directory.
+			It allows developers to visualize the graphical elements ordering (with their Y coordinates).
+		</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_debug_ordering.png"/>
+		</p>
+		<p>As mentioned above, it also allows developers to inspect the content of the interaction EAnnotations. These annotations stands for the events used in ordering sequence. (see the first 
+			<i>Ordering Principles</i> section above).
+		</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_debug_eannotation.png"/>
+		</p>
+		<h2 id="Services_9">Services</h2>
+		<p>Java services specific to Sequence diagram are provided by <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.services</code> and <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.services.reorder</code> packages.</p>
+		<h3 id="SequenceDiagramServices">SequenceDiagramServices</h3>
+		<p>Main entry point service for the following operations:</p>
+		<ul>
+			<li>Initialize semantic elements and position them on the diagram</li>
+			<li>Delete semantic elements</li>
+			<li>Reorder lifelines</li>
+			<li>Reorder interaction fragments</li>
+		</ul>
+		<h3 id="SequenceDiagramDropBehaviorProvider">SequenceDiagramDropBehaviorProvider</h3>
+		<p>Handle <code>Property</code> and <code>Class</code> element dropping on the Sequence diagram (to create a new Lifeline or to set the 
+			<i>represents</i> property on an existing LifeLine).
+		</p>
+		<h3 id="SequenceDiagramOrderServices">SequenceDiagramOrderServices</h3>
+		<p>All services related to the global end ordering of the Sequence diagram.</p>
+		<h3 id="SequenceDiagramSemanticCandidatesServices">SequenceDiagramSemanticCandidatesServices</h3>
+		<p>All services to compute the semantic candidates of the Sequence diagram.</p>
+		<h3 id="SequenceDiagramObservationServices">SequenceDiagramObservationServices</h3>
+		<p>All services to display and edit Observation related elements for Sequence diagrams to be used by the VSM.</p>
+		<h3 id="SequenceDiagramUMLLabelServices">SequenceDiagramUMLLabelServices</h3>
+		<p>Provides Sequence diagram-specific labels for semantic elements.</p>
+		<h3 id="Specific_ordering_services">Specific ordering services</h3>
+		<ul>
+			<li><code>SequenceDiagramReorderElementSwitch</code>: Performs the reordering operations for the Sequence diagram according element type. it combines Semantic Elements ordering and Representation Ends ordering.</li>
+			<li><code>SequenceDiagramEndReorderHelper</code>: Performs reordering of event-based ends (EAnnotation) in Sequence diagram elements.</li>
+			<li><code>SequenceDiagramSemanticReorderHelper</code>: Performs reordering of UML elements in their UML container. UML does not fully the semantic order of fragments but CEA requires to keep the same order for diagram display, fragment containment and Lifeline covering list.</li>
+		</ul>
+		<h2 id="Description_9">Description</h2>
+		<p>The Sequence diagram description is defined in <code>/description/papyrus_sequence.odesign</code>.
+			The main layer 
+			<i>Sequence</i> contains the mappings representing the visual elements.
+			Creation tools are dispatched as usual into 2 tool sections: Node and Edge.
+			There are some specific points to mention. They are described in the subsections below.
+		</p>
+		<h3 id="Reorder">Reorder</h3>
+		<p>Each time an element is moved on the diagram, the reorder tool is called.</p>
+		<ul>
+			<li>SD_ReorderInteractionFragment (
+				<i>Event Reorder Tool</i>): used to reorder all fragments with Y coordinates.
+			</li>
+			<li>SD_ReorderLifeline (
+				<i>Instance Role Reorder Tool</i>): used to reorder Lifelines.
+			</li>
+		</ul>
+		<p>These tools invokes reorder functions provided by the <code>SequenceDiagramOrderServices</code>.</p>
+		<h3 id="Observation_points">Observation points</h3>
+		<p>In the Sequence diagram, a specific mapping allows to define visual elements attached at the start or end of elements.</p>
+		<p>Two <code>Observation Point Mapping</code> are defined in the Papyrus Sequence diagram:</p>
+		<ul>
+			<li>
+				<i>SD_ImplicitTimeElement</i>: Defines by default a transparent Observation point on each execution or message ends. 
+			</li>
+		</ul>
+		<p>They make possible to identify and restrict the area where Time Element tools (<code>TimeObservation</code> and <code>TimeConstraint</code>) or Synchronized message tool can be applied.</p>
+		<ul>
+			<li>
+				<i>SD_TimeElement</i>: Is the visual mapping of 
+				<i>Time Observation</i> and 
+				<i>Time Constraint</i> elements. Even if UML allows to defined several time element on an event, it is not supported by Sirius Diagram Display. So, for the time being, associated creation tool can not be applied on explicit time element.
+			</li>
+		</ul>
+		<h3 id="Semantic_elements_creation">Semantic elements creation</h3>
+		<p>The Sirius Sequence diagram engine needs to know which semantic element has been created to locate it properly where the user performs the action.
+			For instance, when using an Execution creation tool, the user expects to see the new execution at the location where he clicked.
+			To do so, we have to create the instance by using the Sirius 
+			<b>Instance Creation</b> operation. Unlike other diagrams of Paryrus, it is not possible to delegate the creation of main semantic element to a Java service (the one targeted by the mapping).
+		</p>
+		<p>
+			<img border="0" src="../../../image/dev/sirius_sequence_creation_tool.png"/>
+		</p>
+		<h2 id="Creation_and_deletion_of_Elements">Creation and deletion of Elements</h2>
+		<p>Several elements (ExecutionSpecifications, Messages, DurationConstraints, ...) references companion-elements without including them (OccurrenceSpecification, Interval, ...). Such companion-elements must be removed when the main elements is removed unless referenced by another elements.</p>
+		<p>This implies that, in Papyrus Services, following classes must be updated accordingly:</p>
+		<ul>
+			<li><code>org.eclipse.papyrus.uml.domain.services.create.ElementConfigurer$ElementInitializerImpl</code></li>
+			<li><code>org.eclipse.papyrus.uml.domain.services.destroy.ElementDependencyCollector$DestroyDependencyCollectorSwitch</code></li>
+		</ul>
+		<h2 id="Specific_Edit_Part_provider">Specific Edit Part provider</h2>
+		<p>To prevent moving an Execution with messages related to it, we provide a custom <code>EditPolicy</code>. The code is provided by <code>org.eclipse.papyrus.sirius.uml.diagram.sequence.edit.parts</code> package.</p>
+		<ul>
+			<li><code>PapyrusSequenceDiagramEditPartProvider</code>: the contribution to the <code>org.eclipse.gmf.runtime.diagram.ui.editpartProviders</code> extension point. It overrides the Sirius <code>ExecutionEditPart</code> to replace it by the <code>PapyrusExecutionEditPart</code>.</li>
+			<li><code>PapyrusExecutionEditPart</code>: specialization of Sirius <code>ExecutionEditPart</code> to provide specific Selection Edit Policy.</li>
+			<li><code>PapyrusExecutionSelectionEditPolicy</code>: the specific GMF EditPolicy to prevent Execution with connected messages to be moved.</li>
+		</ul>
+		<h1 id="State_Machine_Diagram">State Machine Diagram</h1>
+		<p>The State Machine diagram code is located in the 
+			org.eclipse.papyrus.sirius.uml.diagram.statemachine plugin.</p>
+		<h2 id="Services_10">Services</h2>
+		<p>To handle the specific behavior of Region, since both VerticalStack or HorizontalStack children presentations could not handle the mixed behavior of region (sometimes vertical and sometimes horizontal). Hence, the Freeform children presentation is used combined to a manageRegionPresentation and setChildRepresentation method that allows to chose between either horizontal and vertical.</p>
+		<h2 id="Description_10">Description</h2>
+		<p>The diagram description is located in the papyrus_statemachine.odesign:</p>
+		<p>The State Machine layer defines all the mapping and tools specific to the state machine diagram:</p>
+		<ul>
+			<li>NodeContainer, Node, Edge and BorderedNode mapping.</li>
+			<li>The style of each node.</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior (mostly creation tools), drag and drop from model or from representation tools, label edition tools and deletion tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior (mostly creation tools) and reconnection tools.</li>
+		</ul>
+		<h1 id="Use_Case_Diagram">Use Case Diagram</h1>
+		<p>The Use Case diagram code is located in the 
+<code>org.eclipse.papyrus.sirius.uml.diagram.usecase</code> plugin. Services and diagram tools are tested in the <code>org.eclipse.papyrus.sirius.uml.diagram.usecase.tests plugin</code>.</p>
+		<h2 id="Services_11">Services</h2>
+		<h3 id="UseCaseDiagramServices">UseCaseDiagramServices</h3>
+		<p>UseCaseDiagramServices class handles services used by tools of the UseCase diagram for :</p>
+		<ul>
+			<li>general creation of Node,</li>
+			<li>creation of specific Node (UseCase and Actor).</li>
+		</ul>
+		<h3 id="UseCaseDropBehaviorProvider">UseCaseDropBehaviorProvider</h3>
+		<p>UseCaseDropBehaviorProvider class handles services used by Drag and drop tools (semantic or graphical). It will check drag and drop authorization and it will execute drag and drop action.  </p>
+		<h2 id="Description_11">Description</h2>
+		<p>The diagram description (VSM) is located in the papyrus_usecase.odesign and contains 3 layers :</p>
+		<h3 id="Use_Case">Use Case</h3>
+		<p>The "Use Case" layer defines all the mapping and tools specific to the UseCase diagram:</p>
+		<ul>
+			<li>NodeContainer, Node and Edge mappings.</li>
+			<li>The style of each node</li>
+			<li>The Nodes tool section defines the Nodes palette tools behavior, which are mostly creation tools.</li>
+			<li>The Edges tool section defines the Edges palette tools behavior, which are mostly creation tools.</li>
+			<li>The DeleteAction tool section defines deletion actions.</li>
+			<li>The Reconnect tool section defines the reconnection tools from source and target.</li>
+			<li>The SemanticDrop and Graphical tool sections define the drag and drop from model (semantic) and from representations (graphical).</li>
+			<li>The F2-Edition tool defines direct edit for the label. </li>
+			<li>the Style customization section defines customize style for label or node (for example, abstract classifier label is in italic format). </li>
+		</ul>
+		<p>As done in Composite Structure diagram, to allow creation and reconnection of 
+			<b>Edge on compartment</b> of container, these compartments of container should be added in Source mapping and/or Target mapping of the Edge configuration (see Composite Structure section for more details).
+		</p>
+		<p>Unlike most representations in this diagram, Actor and UseCase are represented with SVG image. </p>
+		<p>To represent all different "Subject" to create in the palette node, a Group has been used in the VSM and each Subject is represented by a container tool inside the Group.  </p>
+		<h3 id="Display_Qualified_Name_8">Display Qualified Name</h3>
+		<p>The "Display Qualified Name" layer allows displaying qualified labels on Nodes or Edges.</p>
+		<h3 id="Display_Applied_Stereotypes_8">Display Applied Stereotypes</h3>
+		<p>The "Display Applied Stereotypes" layer allows to display label with Stereotype on Nodes or Edges.</p>
+		<h1 id="Xtext_integration">Xtext integration</h1>
+		<p>Code in org.eclipse.papyrus.sirius.uml.diagram.textedit override classic editpart to add an xtext parser on each label edition.</p>
+		<h1 id="Tests">Tests</h1>
+		<h2 id="How_to_ensure_new_plugins.2Ffeatures_are_well_configured.3F">How to ensure new plugins/features are well configured?</h2>
+		<p>Each new feature must be added as extra requirements in the pom.xml of the plugin 
+			<b>org.eclipse.papyrus.sirius.bundles.tests</b> to ensure that all plugins provided by the new feature is well configured (about.xml, min/max for dependencies ...) 
+		</p>
+		<h2 id="Test_coverage">Test coverage</h2>
+		<p>The common method to create new tests for sirius diagram is located in org.eclipse.papyrus.sirius.junit.utils. In this plugin, the SiriusDiagramEditorFixture provide all the method to load model, ope session, tests tools that will be used in the several test case.</p>
+		<p>Each specific diagram is tested in a specific plugin. Those tests include:</p>
+		<ul>
+			<li>Diagram creation</li>
+			<li>Diagram deletion</li>
+			<li>Creation tools tests</li>
+			<li>Drag and Drop tools tests</li>
+			<li>Deletion</li>
+		</ul>
+		<p>Each test should check the state of the tested diagram (synchronized/unsynchronized), to ensure that the test is executed on the expected diagram configuration.</p>
+		<h1 id="ClassDiagram">ClassDiagram</h1>
+		<h2 id="AssociationClass">AssociationClass</h2>
+		<p>This element is quite difficult to represent. Its representation is composed with two edges and one node:</p>
+		<ul>
+			<li>
+				<b>CD_AssociationClass_Link</b>, a link with the same behavior than 
+				<b>CD_Association</b>. This link is 
+				<i>Unsynchronizable</i>
+			</li>
+			<li>
+				<b>CD_AssociationClass_Node</b>, a node with the same behavior than 
+				<b>CD_Class</b>. This node can only be owned by the diagram background. This node is 
+				<i>Synchronized</i> in order to appear automatically when a 
+				<b>CD_AssociationClass_Link</b> is represented on the diagram.
+			</li>
+			<li>
+				<b>CD_AssociationClass_NodeToLink</b>, this link relies the two previous elements. It is also 
+				<i>Synchronized</i> in order to appear automatically when a 
+				<b>CD_AssociationClass_Link</b> is represented on the diagram.
+			</li>
+		</ul>
+		<p>The 
+			<b>AssociationClass</b> is owned by the nearest 
+			<b>Package</b> of the source.
+			The 
+			<b>AssociationClass</b> owns 2 
+			<b>Property</b> referenced by the feature 
+			<i>memberEnds</i>.
+		</p>
+		<ul>
+			<li>the first 
+				<b>Property</b> (index 0) is typed by the target of the 
+				<b>AssociationClass</b>,
+			</li>
+			<li>the second 
+				<b>Property</b> (index 1) is typed by the source of the 
+				<b>AssociationClass</b>.
+			</li>
+		</ul>
+	</body>
+</html>

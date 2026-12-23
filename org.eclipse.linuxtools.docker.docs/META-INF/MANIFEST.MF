@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.linuxtools.docker.docs;singleton:=true
+Bundle-Version: 5.19.0.202506031941
+Bundle-Vendor: %providerName
+Require-Bundle: org.eclipse.help
+Bundle-Localization: plugin
+Automatic-Module-Name: org.eclipse.linuxtools.docker.docs
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="containers/org.eclipse.linuxtools.docker.d
+ ocs";commitId=9a9828ebd1dc8bf7f649e07e3a0b1b327190280a
+Bundle-License: Eclipse Public License v2.0
+

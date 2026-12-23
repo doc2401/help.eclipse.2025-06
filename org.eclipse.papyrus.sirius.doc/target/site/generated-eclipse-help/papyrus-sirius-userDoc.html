@@ -1,0 +1,522 @@
+<?xml version='1.0' encoding='utf-8' ?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+		<title>papyrus-sirius-userDoc</title>
+	</head>
+	<body>
+		<h1 id="Papyrus-SiriusDiag_Integration_Introduction">Papyrus-SiriusDiag Integration Introduction</h1>
+		<p>This part of the documentation deals with features provided by the integration to Papyrus. </p>
+		<p>For a better experience, you should activate the Papyrus Perspective before reading this documentation.</p>
+		<h1 id="How_to_create_a_new_Sirius_Diagram_in_my_UML_model">How to create a new Sirius Diagram in my UML model</h1>
+		<p>Once a UML model is created, go into the 
+			<i>Model Explorer</i>, select a UML element from which to start the document, then 
+			<i>Right-Click</i>-&gt;
+			<i>New Class Diagram</i>.
+		</p>
+		<p>
+			<img border="0" src="../../../image/user/9_NewSiriusDiagram.png"/>
+		</p>
+		<p>The corresponding sirius diagram is opened inside Papyrus.</p>
+		<p>Or from the View Explorer, click on the create view, select the root element and finally the view to create.</p>
+		<p>
+			<img border="0" src="../../../image/user/2_NotationView.png"/>
+		</p>
+		<h1 id="How_to_show.2Fhide_Sirius_Diagram_in_the_ModelExplorer">How to show/hide Sirius Diagram in the ModelExplorer</h1>
+		<p>The created DSemanticDiagram are displayed in the ModelExplorer as children of the element .
+			This customization is not loaded by default.</p>
+		<p>Open the 
+			<i>Model Explorer</i> view and use the customize model explorer to load the 
+			<i>Sirius Diagram</i> customization:
+		</p>
+		<p>
+			<img border="0" src="../../../image/user/3_ModelExplorer.png"/>
+		</p>
+		<h1 id="How_to_use_sirius_diagram">How to use sirius diagram</h1>
+		<h2 id="Sirius_diagram">Sirius diagram</h2>
+		<p>To have a global overview of sirius diagram. You can have a look at the sirius diagram documentation.
+			See 
+			<a href="https://www.eclipse.org/sirius/doc/user/diagrams/Diagrams.html">https://www.eclipse.org/sirius/doc/user/diagrams/Diagrams.html</a>
+		</p>
+		<p>While most part is similar to the former GMF diagram. There are some small differences between both.</p>
+		<p>Sirius Diagram provides a synchronization mechanism. The user can Synchronize/Unsynchronize each diagram using the contextual menu.</p>
+		<p>
+			<img border="0" src="../../../image/user/SiriusDiagram_UnsynchronizedMenu.png"/>
+		</p>
+		<p>In addition, Sirius is able to display the status (Synchronized/Unsynchronized) of the diagram in its bottom right corner.</p>
+		<p>NB: At the startup, Papyrus activates these two Sirius preferences: 
+			- new diagram are unsynchronized
+			- the diagram status is displayed for the new diagram</p>
+		<p>The Unsynchronized status:
+
+			<img border="0" src="../../../image/user/unsynchronized_status.png"/>
+		</p>
+		<p>The synchronized status:
+
+			<img border="0" src="../../../image/user/synchronized_status.png"/>
+		</p>
+		<h3 id="Layers">Layers</h3>
+		<p>Layers can be defined to hide or show several mapping and/or several tools in the palette in a diagram.
+			We also use this feature to show/hide applied stereotypes and qualified name in the labels of the elements displayed in the diagram.</p>
+		<p>
+			<img border="0" src="../../../image/user/4_Layer.png"/>
+		</p>
+		<h1 id="Common">Common</h1>
+		<h2 id="Palette_tools">Palette tools</h2>
+		<p>Palette tools is divided in two categories, one for the creation of element represented has nodes and the other for the creation of edge elements.</p>
+		<p>
+			<img border="0" src="../../../image/user/5_Palette.png"/>
+		</p>
+		<h2 id="Drag_and_drop_from_explorer">Drag and drop from explorer</h2>
+		<p>Drag and drop tools have been implemented to allow to create views for existing element that are not represented yet in the diagram.</p>
+		<h2 id="Drag_and_drop_inside_diagram">Drag and drop inside diagram</h2>
+		<p>Drag and drop inside diagram is also available, but depending of the kind of element that is drag and drop, the behavior can be different.</p>
+		<p>When the Drag and Drop of a Node or BorderNode is authorized on a NodeContainer or Node, the target appears highlighted. Otherwise, if Drag and Drop is not authorized for a Node or BorderNode, the target NodeContainer or Node is not highlighted. 
+			For BorderNodes, the phantom of the moved graphical element always appears on Drag and Drop compatible zones (i.e. the border of a NodeContainer or Node), but this does not mean that Drag and Drop is possible if the target element is not highlighted.</p>
+		<p>
+			<img width="1200" border="0" src="../../../image/user/BorderNode_DnD.png"/>
+		</p>
+		<p>On the left image, Drag and Drop is allowed. On the right, Drag and Drop is not allowed.</p>
+		<h2 id="Deletion_.28from_diagram_or_model.29">Deletion (from diagram or model)</h2>
+		<p>To delete element from diagram only, user selects first the element on diagram to remove and then he can click on "Delete from Diagram" button in the toolbar. This button is only available when diagram is unsynchronized.
+			To delete element from model, user selects first the element to remove and then he can click on "Delete from Model" button in the toolbar. The element will be removed semantically  and from diagram whatever activated synchronize mode.</p>
+		<p>
+			<img border="0" src="../../../image/user/DeleteButtons.png"/>
+		</p>
+		<p>Deletion of graphical element (only the view, not the semantic element) can be done using the shortcut (SHITF + DEL)</p>
+		<p>Deletion from the model can be done using a simple delete with DEL key.</p>
+		<h2 id="Show_.2F_Hide">Show / Hide</h2>
+		<p>Using the shortcut CTRL + H, you can simply show or hide and element from the diagram.</p>
+		<p>
+			<img border="0" src="../../../image/user/5_ShowHide.png"/>
+		</p>
+		<h2 id="Diagram_Synchronization_with_the_ModelExplorer">Diagram Synchronization with the ModelExplorer</h2>
+		<p>When the user selects an element in a Sirius Diagram, this element is selected in the Papyrus ModelExplorer.</p>
+		<h2 id="Diagram_Synchronization_with_the_Property_View">Diagram Synchronization with the Property View</h2>
+		<p>When the user selects an element in a Sirius Diagram, the property view of this element is displayed.</p>
+		<h2 id="ModelExplorer_Synchronization_with_a_Papyrus_Sirius_Diagram">ModelExplorer Synchronization with a Papyrus Sirius Diagram</h2>
+		<p>When the user selects an element in the ModelExplorer, if the open Diagram contains a graphical representation of this element, this one is selected.</p>
+		<h2 id="Pin_.2F_Unpin">Pin / Unpin</h2>
+		<p>Pinning an element makes it protected from any action which can modify the position of this element in the diagram, such as arrange all.</p>
+		<h2 id="Xtext">Xtext</h2>
+		<p>Xtext autocompletion is available when renaming an element using direct edition with F2 shortcut. When using Ctrl + Space key, the auto completion tool propose a list of label to use.</p>
+		<p>
+			<img border="0" src="../../../image/user/10_Xtext.png"/>
+		</p>
+		<h2 id="Rotative_Images">Rotative Images</h2>
+		<p>Rotative images can be applied to Bordered Nodes. These Bordered Nodes use an image whose orientation depends on the position of the Bordered Node regarding its parent Node or Container. For example, with the InputPin and OutputPin on the Activity diagram, the arrow image used in these Bordered Nodes rotates according to the North/South/East/West position of the Bordered Node.</p>
+		<p>
+			<img border="0" src="../../../image/user/rotative_images1.png"/>
+
+			<img border="0" src="../../../image/user/rotative_images2.png"/>
+		</p>
+		<p>
+			<img border="0" src="../../../image/user/rotative_images3.png"/>
+
+			<img border="0" src="../../../image/user/rotative_images4.png"/>
+		</p>
+		<h2 id="Popup_Bar">Popup Bar</h2>
+		<p>Since Sirius 7.2.0, the popup bar is now displayed when the mouse is hover a diagram element. This popup displays available tools for this specific element.</p>
+		<p>
+			<img border="0" src="../../../image/user/popupBar.png"/>
+		</p>
+		<h1 id="Activity_Diagram">Activity Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/ADdiagram.png"/>
+		</p>
+		<h2 id="Representation">Representation</h2>
+		<h3 id="Label">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features">Specific Features</h3>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true is displayed in italic</li>
+			<li>On the Sirius 
+				<i>ActivityDiagram</i>, when creating an 
+				<i>ActivityPartition</i> in an 
+				<i>Activity</i>, the partition is added in the 
+				<i>Activity#partition</i> feature of the 
+				<i>Activity</i>. This feature is a subset of the 
+				<i>Activity#OwnedGroup</i> containment feature.
+			</li>
+			<li>An 
+				<i>AcceptEventAction</i> is represented with an hourglass when it has exactly one 
+				<i>Trigger</i> that references a 
+				<i>TimeEvent</i> in its 
+				<i>Trigger#event</i> feature.
+			</li>
+		</ul>
+		<h4 id="Pins">Pins</h4>
+		<p>Here are some specific behavior about the Pin in the Sirius based ActivityDiagram:</p>
+		<ul>
+			<li>The Pin creation tool is deactivated if several containment features are possible to own the Pin.</li>
+			<li>On an UML element, if the feature multiplicity is [0..1] or [1..1] or [1..*], a Pin is created at the same time as the element creation. </li>
+			<li>The Pin name is set with the name of the feature, if the feature is [0..1] or [1..1].</li>
+		</ul>
+		<h4 id="Graphical_Container">Graphical Container</h4>
+		<p>Some containers do not contain semantically their graphical nodes. This is the case for <code>ActivityPartition</code> and <code>InterruptibleActivityRegion</code>.</p>
+		<p>ActivityNodes contained in those containers are owned by the first parent <code>Activity</code>.</p>
+		<p>
+			<img border="0" src="../../../image/user/activityNodeGraphicalContainer.png"/>
+
+			<img border="0" src="../../../image/user/activityNodeSemanticContainer.png"/>
+		</p>
+		<h4 id="Decision_Node">Decision Node</h4>
+		<p>
+			<img border="0" src="../../../image/user/decisionNode.png"/>
+		</p>
+		<p>A note attached to the <code>DecisionNode</code> is displayed when the <code>DecisionNode#decisionInput</code> feature is set.</p>
+		<p>Note that when deleting the <code>DecisionNode</code> from the diagram, the note might still be present. Indeed, the delete from diagram action does not trigger the refresh of the diagram.</p>
+		<p>You need to manually perform the refresh to make the note disappear (F5 or the refresh tab-bar button).</p>
+		<h2 id="Edge_creation">Edge creation</h2>
+		<p>Edges are allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear.
+			It is not possible for now to create an edge between two Edges or between an Edge and a Node. </p>
+		<h2 id="Direct_Edit">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop">Graphical Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<ul>
+			<li>Border nodes in general cannot be drag and dropped. (Pin, ExpansionNode, ActivityParameterNode)</li>
+		</ul>
+		<h2 id="Semantic_Drag_and_Drop">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			No specific cases have been implemented here.</p>
+		<h2 id="Reconnection">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h1 id="Class_Diagram">Class Diagram</h1>
+		<h2 id="Features">Features</h2>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true are displayed in italic</li>
+			<li>Label of UML element with the isStatic feature set to true are underlined.</li>
+		</ul>
+		<h3 id="UML::Property">UML::Property</h3>
+		<ul>
+			<li>Specific menu to create a default value on a UML::Property from the diagram</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/user/ClassDiagram_Property_CreateDefaultValue.png"/>
+		</p>
+		<ul>
+			<li>Specific menu to delete a default value on a UML::Property directly from the diagram</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/user/ClassDiagram_Property_DeleteDefaultValue.png"/>
+		</p>
+		<h1 id="Communication_Diagram">Communication Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/CODdiagram.png"/>
+		</p>
+		<h2 id="Representation_2">Representation</h2>
+		<h3 id="Label_2">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_2">Specific Features</h3>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true is displayed in italic</li>
+			<li>Label of Lifeline which represent a Property will display the Property name instead of the Lifeline name.</li>
+		</ul>
+		<h2 id="Edge_creation_2">Edge creation</h2>
+		<ul>
+			<li>Edges are usually allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear. It is not possible for now to create an edge between two Edges or between an Edge and a Node. </li>
+		</ul>
+		<ul>
+			<li>Messages can only be created between Lifelines and the message orientation is displayed with a target arrow on the edge. </li>
+		</ul>
+		<ul>
+			<li>Links can only be created to link a Comment or Constraint to an other element.</li>
+		</ul>
+		<h2 id="Direct_Edit_2">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_2">Graphical Drag and Drop</h2>
+		<p>No graphical drop is authorized on this diagram because there is no Container node.</p>
+		<h2 id="Semantic_Drag_and_Drop_2">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			Some specific cases have been implemented:</p>
+		<ul>
+			<li>A 
+				<b>Type can be drag and drop on the Interaction</b> root of the digram. A new Property will be semantically created and this Property will be typed with the Type. Then a Lifeline will be semantically created and this Lifeline will represent the new Property (feature represents is used). Finally, the node to represent the Lifeline will be created on the Interaction root of the diagram.
+			</li>
+			<li>A 
+				<b>Property can be drag and drop on a Lifeline node</b>. Then, the Lifeline will represent this Property (feature represents is used).
+			</li>
+			<li>A 
+				<b>Type can be drag and drop on a Lifeline node</b>. A new Property will be semantically created and this Property will be typed with the Type. Then the Lifeline will represent the new Property.  
+			</li>
+		</ul>
+		<h2 id="Reconnection_2">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h1 id="Component_Diagram">Component Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/CPDdiagram.png"/>
+		</p>
+		<h2 id="Representation_3">Representation</h2>
+		<h3 id="Label_3">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_3">Specific Features</h3>
+		<ul>
+			<li>Label of UML elements with the isAbstract feature set to true are displayed in italic</li>
+			<li>Label of Properties with the isStatic feature set to true are underlined. </li>
+			<li>Label of Ports with the isConjugated feature set to true are displayed with "~" as prefix.</li>
+			<li>Properties in Components with the aggregation feature set to AggregationKind::shared are displayed with a dashed border. </li>
+			<li>Interfaces have a "receptions" compartment to store Reception elements.</li>
+			<li>Connector edges are represented with cardinalities, as in the Composite Structure diagram.</li>
+		</ul>
+		<h2 id="Edge_creation_3">Edge creation</h2>
+		<ul>
+			<li>Edges are usually allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear. It is not possible for now to create an edge between two Edges or between an Edge and a Node. </li>
+		</ul>
+		<h2 id="Direct_Edit_3">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_3">Graphical Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<ul>
+			<li>Ports cannot be drag and dropped on another container (like Border nodes in other diagrams)</li>
+		</ul>
+		<h2 id="Semantic_Drag_and_Drop_3">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			Some specific cases have been implemented here:</p>
+		<ul>
+			<li>Type can be drag and drop on Property or Port to type its associated semantic element.</li>
+			<li>Property/Port contained in Type can be drag and drop on Property/Port typed by this Type.</li>
+		</ul>
+		<h2 id="Reconnection_3">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h1 id="Composite_Structure_Diagram">Composite Structure Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/CSDdiagram.png"/>
+		</p>
+		<h2 id="Representation_4">Representation</h2>
+		<h3 id="Label_4">Label</h3>
+		<p>Keywords on Node and Edge are displayed in the first separate line of the label.
+			If the semantic element is stereotyped, the stereotype is displayed in a second separate line (only when the stereotype layer is activated).
+			Finally, the internationalized label will be displayed on the third line.
+			The internationalized label displayed can be the qualified label if the corresponding layer is activated. It also can be the simple name of the element if there is no internationalized label and for specific case, the label can be more complex. For example, on Property, the label can contain Direction and name and type.</p>
+		<p>
+			<img border="0" src="../../../image/user/LabelDisplay.png"/>
+		</p>
+		<p>Each created NamedElement is automatically named. Strategy used to build the name of new element is the same than the third option in Papyrus preference naming strategy called "Unique index". 
+			The name convention forces a unique index by looking at all the contents of the current parent and looking for all elements that have the same name without the suffix (i.e. name of the Metaclass to create without any number). Finally the name of the new element is given by its Metaclass name suffixed by the number of element with the same name incremented by one.</p>
+		<h3 id="Specific_Features_4">Specific Features</h3>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true is displayed in italic</li>
+			<li>Label of UML element with the isStatic feature set to true is underlined.</li>
+			<li>Label of Port with the isConjugated feature set to true is displayed with "~" as prefix.</li>
+			<li>Property Node with feature aggregation equals to 
+				<i>shared</i> is represented with a dash line border.
+			</li>
+		</ul>
+		<h2 id="Edge_creation_4">Edge creation</h2>
+		<p>Edges are allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear.
+			It is not possible for now to create an edge between two Edges or between an Edge and a Node. </p>
+		<h2 id="Direct_Edit_4">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_4">Graphical Drag and Drop</h2>
+		<p>If a user want to drag and drop a graphical element in another one, he has to select an element on the diagram and drag and drop it in a new element.</p>
+		<p>General rule for graphical drag and drop is the following one.</p>
+		<p>You can drag and drop an element in a new container where the drag and drop element type is accepted as a child of the new container. For example, you can drag and drop an Activity from its container into Classifier or Package. </p>
+		<p>Some specific cases have been implemented :</p>
+		<ul>
+			<li>Property can only be drag and drop on Structured Classifier or typed Property,</li>
+			<li>Ports are not authorized to be drag and drop,</li>
+			<li>Comment can only be drag and drop on an Element different from a Comment.</li>
+		</ul>
+		<h2 id="Semantic_Drag_and_Drop_4">Semantic Drag and Drop</h2>
+		<p>If a user want to drag and drop an element from the model explorer view on the diagram, he has to select the element from ModelExplorer view and drag and drop it into its container Node in the diagram (no semantic modification). 
+			Semantic drag and drop will always be authorized in its container representation except for specific case :</p>
+		<ul>
+			<li>Type can be drag and drop on Property or Port to type its associated semantic element.</li>
+			<li>Collaboration can be drag and drop on CollaborationUse to type its associated semantic element.</li>
+		</ul>
+		<p>Semantic drag and drop of Edge will drag and drop Edge on diagram if it does not already exist. If source Edge or target Edge or both are not represented on diagram, source and/or target will be drag and drop too.</p>
+		<p>
+			<img border="0" src="../../../image/user/DragAndDropEdge.png"/>
+		</p>
+		<h2 id="Reconnection_4">Reconnection</h2>
+		<p>To reconnect an Edge, users can click on the source or target of the Edge to reconnect and drag and drop this end Edge on a new element. If the new source or target is an element represented with a compartment, the user can drag and drop the end Edge on the compartment of the element or on the header of the element, reconnection will work in both cases. </p>
+		<h2 id="Representation_loop_on_typed_property">Representation loop on typed property</h2>
+		<p>On a synchronized diagram, it is possible to create infinity representation loop on property typed with its container directly or indirectly. Indeed, on property typed in synchronized diagram, content of the type is represented in the property. So if a port is type by its container, the port is represented on the port and so on.</p>
+		<p>
+			<img border="0" src="../../../image/user/CSD_LoopOnTypedPort.png"/>
+		</p>
+		<p>To avoid this configuration, every Node detected in the infinity loop will not be represented and an error message will be display in the Error Log. </p>
+		<p>This message warn user that "A potential infinity loop has been detected: The port XXX is typed by XXX which directly or indirectly references XXX through ports type hierarchy."</p>
+		<p>
+			<img border="0" src="../../../image/user/CSD_FixLoopOnTypedPort.png"/>
+		</p>
+		<h1 id="Deployment_Diagram">Deployment Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/DDdiagram.png"/>
+		</p>
+		<h2 id="Representation_5">Representation</h2>
+		<h3 id="Label_5">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_5">Specific Features</h3>
+		<ul>
+			<li>Label of UML elements with the isAbstract feature set to true are displayed in italic</li>
+		</ul>
+		<h2 id="Edge_creation_5">Edge creation</h2>
+		<ul>
+			<li>Edges are usually allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear. It is not possible for now to create an edge between two Edges or between an Edge and a Node. </li>
+		</ul>
+		<h2 id="Direct_Edit_5">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_5">Graphical Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h2 id="Semantic_Drag_and_Drop_5">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here. No specific cases have been implemented here. </p>
+		<h2 id="Reconnection_5">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h1 id="Package_Diagram">Package Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/PADdiagram.png"/>
+		</p>
+		<h2 id="Representation_6">Representation</h2>
+		<h3 id="Label_6">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h2 id="Edge_creation_6">Edge creation</h2>
+		<ul>
+			<li>Edges are usually allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear. It is not possible for now to create an edge between two Edges or between an Edge and a Node. </li>
+		</ul>
+		<ul>
+			<li>Links can only be created to link a Comment or Constraint to an other element.</li>
+		</ul>
+		<h2 id="Direct_Edit_6">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_6">Graphical Drag and Drop</h2>
+		<p>No graphical drop is authorized on this diagram because there is no Container node.</p>
+		<h2 id="Semantic_Drag_and_Drop_6">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here. No specific cases have been implemented here. </p>
+		<h2 id="Reconnection_6">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<h1 id="Profile_Diagram">Profile Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/PRDdiagram.png"/>
+		</p>
+		<h2 id="Representation_7">Representation</h2>
+		<h3 id="Label_7">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_6">Specific Features</h3>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true is displayed in italic</li>
+		</ul>
+		<h2 id="Edge_creation_7">Edge creation</h2>
+		<p>Edges are allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear.
+			It is not possible for now to create an edge between two Edges or between an Edge and a Node. </p>
+		<h2 id="Direct_Edit_7">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. 
+			It is not possible to activate the direct edit on an imported metaclass.</p>
+		<h2 id="Graphical_Drag_and_Drop_7">Graphical Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			No specific cases have been implemented here.</p>
+		<h2 id="Semantic_Drag_and_Drop_7">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			No specific cases have been implemented here.</p>
+		<h2 id="Reconnection_7">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			When reconnecting an Extension target to another Class, the Stereotype property type is updated.</p>
+		<h1 id="Sequence_Diagram">Sequence Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/sequenceDiagram.png"/>
+		</p>
+		<h2 id="Representation_8">Representation</h2>
+		<h3 id="Label_8">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_7">Specific Features</h3>
+		<p>We describe here some specific features. For other features, see the sections below for more details.</p>
+		<ul>
+			<li>The Sequence Diagram is always Synchronized with the semantic model.
+				<ul>
+					<li>If a second Sequence diagram is created on the same interaction, the elements ordering will be the same. Only the layout can be different (gapes, heights etc.).</li>
+				</ul>
+			</li>
+			<li>Some ordering information are stored in the root 
+				<i>Interaction</i> element. If the Interaction model is modified externally (out of the Sequence Diagram) by adding or removing elements, the ordering cannot be guaranteed. 
+			</li>
+		</ul>
+		<p>It is highly recommended to avoid direct model modifications (adding or removing elements) out of the Sequence Diagram (by using the Model Explorer for instance).</p>
+		<h2 id="Node_creation">Node creation</h2>
+		<ul>
+			<li>Executions are created by applying the tool on a lifeline.</li>
+			<li>CombinedFragment can be created by applying the tool on a target lifeline or by a click + drag on a whole area to cover several lifelines.</li>
+			<li>Time Constraints and Time Observations can be created by selecting the event end where it should be created. Only one TimeConstraint or TimeObservation can be created by event end.</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/user/SD_TimeObservationTool.png"/>
+		</p>
+		<h2 id="Edge_creation_8">Edge creation</h2>
+		<p>In the sequence diagram, messages are allow between lifeline and executions.
+			Messages can be recursive on the same execution or lifeline.</p>
+		<ul>
+			<li>We can create a synchronized message on an existing execution by selecting its start area:</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/user/SD_MsgSyncObservation.png"/>
+		</p>
+		<ul>
+			<li>Lost and Found messages are created by selecting the send or receive event location on a lifeline or an execution.</li>
+			<li>Create and Delete messages are created by selecting the send event location first and then the target lifeline.</li>
+			<li>The DurationConstraint and the DurationObservation can be created by selecting two event end. If the two event end belongs to the same fragment, the duration is represented by a label and a simple edge toward the element. Otherwise, it is represented by a bracket edge.</li>
+		</ul>
+		<p>
+			<img border="0" src="../../../image/user/SD_DurationCreation.png"/>
+		</p>
+		<h2 id="Direct_Edit_8">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label.</p>
+		<h2 id="Graphical_Drag_and_Drop_8">Graphical Drag and Drop</h2>
+		<ul>
+			<li>Only 
+				<i>Comment</i> and 
+				<i>Constraint</i> can be  graphically drag and drop. 
+			</li>
+			<li>Executions can be moved within or out of a CombinedFragment but cannot be dropped on another lifeline. </li>
+		</ul>
+		<p>
+			<b>Note:</b> An execution with at least one message connected cannot be moved. With this restriction, we avoid complex reordering issues.
+		</p>
+		<ul>
+			<li>Messages can be moved vertically, and thus, be connected to another execution for instance.</li>
+		</ul>
+		<h2 id="Semantic_Drag_and_Drop_8">Semantic Drag and Drop</h2>
+		<p>The Sequence diagram allows to drop a 
+			<i>Property</i> or a 
+			<i>Class</i> from the semantic explorer on the diagram.
+		</p>
+		<ul>
+			<li>If a Property is dropped on a Lifeline, the <code>lifeline#represents</code> feature is set with the dropped property.</li>
+			<li>If a Class is dropped on a Lifeline, a Property is created and typed with the dropped Class. The <code>lifeline#represents</code> feature is set with the created property.</li>
+			<li>If a Class or a Property is dropped on the diagram blank, the LifeLine is created and the <code>lifeline#represents</code> feature is set as described above.</li>
+		</ul>
+		<h2 id="Reconnection_8">Reconnection</h2>
+		<ul>
+			<li>A message can be moved vertically (in this case, it is an event reordering). A message end (send or receive) cannot be reconnected.</li>
+			<li>A Link edge can be reconnected to another element or another Comment or Constraint.</li>
+		</ul>
+		<h1 id="Use_Case_Diagram">Use Case Diagram</h1>
+		<p>
+			<img border="0" src="../../../image/user/UCDdiagram.png"/>
+		</p>
+		<h2 id="Representation_9">Representation</h2>
+		<h3 id="Label_9">Label</h3>
+		<p>Same format as for the Composite Structure diagram is used here.</p>
+		<h3 id="Specific_Features_8">Specific Features</h3>
+		<ul>
+			<li>Label of UML element with the isAbstract feature set to true is displayed in italic</li>
+		</ul>
+		<h2 id="Edge_creation_9">Edge creation</h2>
+		<p>Edges are allowed between Nodes with their type matching the correct type of source and target. If Edge is not authorized, a forbidden decorator will appear.
+			It is not possible for now to create an edge between two Edges or between an Edge and a Node. </p>
+		<h2 id="Direct_Edit_9">Direct Edit</h2>
+		<p>DirectEdit on this diagram only authorizes to edit the name of the element on which DirectEdit tool is activated. Remember that direct Edit can be launched with F2 key or double click on label. </p>
+		<h2 id="Graphical_Drag_and_Drop_9">Graphical Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+		<p>Some specific cases have been implemented :</p>
+		<ul>
+			<li>Actors are not authorized to be drag and drop into Subject, Subject can only contains UseCase</li>
+			<li>when UseCase is drag and drop inside Subject, subject feature of UseCase is updated with its new Subject container and feature ownedUseCase of the Subject Container is filled with the UseCase</li>
+			<li>when UseCase is drag and drop outside of Subject, the former Subject container is removed from the subject feature of UseCase and the UseCase is removed from the ownedUseCase feature of the former Subject container.</li>
+		</ul>
+		<h2 id="Semantic_Drag_and_Drop_9">Semantic Drag and Drop</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.
+			No specific cases have been implemented here.</p>
+		<h2 id="Reconnection_9">Reconnection</h2>
+		<p>Same rules as for the Composite Structure diagram are used here.</p>
+	</body>
+</html>
